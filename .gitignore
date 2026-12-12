@@ -14,3 +14,6 @@ out/
 dist/
 node_modules/.cache/.eslintcache
 node_modules/.cache/default-development/index.pack.old
+.env*.local
+# local analytics database (npm run db:dev)
+.pglite/

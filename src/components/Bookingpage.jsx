@@ -3,6 +3,7 @@ import Head from "next/head";
 import { useRouter } from "next/router";
 import { useRedesignReveal } from "../lib/useRedesign";
 import { serviceSchema, JsonLd } from "../lib/serviceSchema";
+import { track } from "../lib/track";
 const boothHero = '/images/photobooth.webp';
 
 const BookingPage = () => {
@@ -87,6 +88,10 @@ const BookingPage = () => {
       const data = await response.json();
 
       if (response.ok) {
+        track("booking_submit", {
+          label: `${formData.boothType} · ${formData.packageDuration}`,
+          detail: formData.price ? `$${formData.price}` : undefined,
+        });
         setStatus("Booking submitted! Booking confirmation sent.");
         router.push('/thankyou');
         setFormData({

@@ -22,7 +22,10 @@ module.exports = {
   siteUrl: "https://www.photoboothwithshan.com.au",
   generateRobotsTxt: true,
   sitemapSize: 5000,
-  exclude: ["/thankyou", "/pay", "/pbseopage"],
+  exclude: ["/thankyou", "/pay", "/pbseopage", "/admin", "/admin/*"],
+  robotsTxtOptions: {
+    policies: [{ userAgent: "*", allow: "/", disallow: "/admin" }],
+  },
   changefreq: "weekly",
   priority: 0.7,
   transform: async (config, path) => {

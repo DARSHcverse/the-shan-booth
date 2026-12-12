@@ -14,6 +14,8 @@ const Layout = ({ children }) => {
       {showBookNow && (
         <button
           className="book-now-floating"
+          data-track="cta_click"
+          data-track-label="Floating Book Now"
           onClick={() => router.push("/booking")}
           type="button"
         >

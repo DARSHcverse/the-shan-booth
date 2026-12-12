@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { useConsent } from "./ConsentProvider";
+import { track } from "../lib/track";
 const fb = '/images/icon-facebook.webp';
 const ig = '/images/icon-instagram.webp';
 const tw = '/images/icon-twitter.webp';
@@ -35,6 +36,7 @@ const Footer = () => {
       });
 
       if (response.ok) {
+        track("contact_submit", { label: "Footer contact form" });
         router.push('/thankyou');
         setFormData({ name: '', email: '', message: '' });
         setStatus('');

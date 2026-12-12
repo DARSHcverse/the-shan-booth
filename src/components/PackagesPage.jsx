@@ -240,7 +240,14 @@ const PackagesPage = () => {
                     <li key={index}>{feature}</li>
                   ))}
                 </ul>
-                <a className="rd-book" href={QUICK_QUOTE_URL}>Inquire</a>
+                <a
+                  className="rd-book"
+                  href={QUICK_QUOTE_URL}
+                  data-track="package_click"
+                  data-track-label={`${activeType === 'glam' ? 'Glam Booth' : 'Open & Enclosed'} · ${pkg.duration} · ${pkg.price}`}
+                >
+                  Inquire
+                </a>
               </div>
             ))}
           </div>

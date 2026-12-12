@@ -3,6 +3,7 @@ import Head from "next/head";
 import { useRouter } from "next/router";
 import { useRedesignReveal } from "../lib/useRedesign";
 import { serviceSchema, JsonLd } from "../lib/serviceSchema";
+import { track } from "../lib/track";
 
 // Keep in sync with Bookingpage.jsx / PackagesPage.jsx
 const BOOTHS = [
@@ -47,6 +48,7 @@ const QuickQuote = () => {
         }),
       });
       if (!response.ok) throw new Error("Request failed");
+      track("quote_submit", { label: `${booth} · ${hours} hours`, detail: `$${price}` });
       if (typeof window !== "undefined" && typeof window.gtag === "function") {
         window.gtag("event", "generate_lead", { value: price, currency: "AUD", booth_type: booth });
       }

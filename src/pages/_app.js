@@ -1,12 +1,15 @@
 import "../App.css";
 import "../styles/redesign.css";
+import { useEffect } from "react";
 import Head from "next/head";
 import Script from "next/script";
+import Router, { useRouter } from "next/router";
 import Layout from "../components/Layout";
 import { ConsentProvider, useConsent } from "../components/ConsentProvider";
 import CookieConsentBanner from "../components/CookieConsentBanner";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/next";
+import { startTracking } from "../lib/track";
 
 function TrackingScripts() {
   const { consent } = useConsent();
@@ -33,6 +36,23 @@ function TrackingScripts() {
 }
 
 function MyApp({ Component, pageProps }) {
+  const router = useRouter();
+  const isAdmin = router.pathname.startsWith("/admin");
+
+  useEffect(() => startTracking(Router), []);
+
+  if (isAdmin) {
+    return (
+      <>
+        <Head>
+          <meta name="viewport" content="width=device-width, initial-scale=1" />
+          <meta name="robots" content="noindex, nofollow" />
+        </Head>
+        <Component {...pageProps} />
+      </>
+    );
+  }
+
   return (
     <ConsentProvider>
       <Head>

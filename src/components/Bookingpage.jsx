@@ -4,6 +4,7 @@ import { useRouter } from "next/router";
 import { useRedesignReveal } from "../lib/useRedesign";
 import { serviceSchema, JsonLd } from "../lib/serviceSchema";
 import { track } from "../lib/track";
+import { BOOTH_PRICES } from "../../api/_boothPrices";
 const boothHero = '/images/photobooth.webp';
 
 const BookingPage = () => {
@@ -24,27 +25,8 @@ const BookingPage = () => {
 
   const [status, setStatus] = useState("");
 
-  // Booth pricing structure
-  const boothPrices = {
-    "Open Booth": {
-      "2 Hours": 390,
-      "3 Hours": 550,
-      "4 Hours": 700,
-      "5 Hours": 800,
-    },
-    "Glam Booth": {
-      "2 Hours": 490,
-      "3 Hours": 590,
-      "4 Hours": 750,
-      "5 Hours": 860,
-    },
-    "Enclosed Booth": {
-      "2 Hours": 390,
-      "3 Hours": 550,
-      "4 Hours": 700,
-      "5 Hours": 800,
-    },
-  };
+  // Booth pricing lives in api/_boothPrices.js (shared with the server, which charges it).
+  const boothPrices = BOOTH_PRICES;
 
   const generateInvoiceNumber = () => {
     const now = new Date();

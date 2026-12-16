@@ -1,226 +1,127 @@
-import React from "react";
-import Head from "next/head";
-const weddingImg = '/images/wedding.webp';
-const weddingImg2 = '/images/wedding2.webp';
-const WeddingStrip = '/images/weddingstrip.webp';
+import EventLanding from "./EventLanding";
 
-const WeddingLanding = () => {
-  return (
+const PAGE = {
+  path: "/weddings",
+  title: "Wedding Photo Booth Hire Melbourne from $550 | The Shan Booth",
+  description:
+    "Wedding photo booths across Melbourne, Geelong and the Surf Coast. Attendant, unlimited prints, online gallery and a printed guest book with 4-hour packages.",
+  h1: "Wedding Photo Booth Hire in Melbourne",
+  crumb: "Weddings",
+  serviceType: "Wedding Photo Booth Hire",
+  ctaLabel: "Check your wedding date",
+  intro: (
     <>
-      {/* ✅ SEO + Meta Tags */}
-      <Head>
-        <title>Wedding Photo Booth Hire Melbourne | The Shan Booth</title>
-
-        <meta
-          name="description"
-          content="Elegant wedding photo booth hire in Melbourne with unlimited prints, classy props & instant sharing. Servicing Melbourne, Geelong & Tarneit."
-          key="description"
-        />
-
-        <meta
-          name="keywords"
-          content="wedding photo booth hire Melbourne, wedding photobooth Melbourne, wedding reception photo booth hire, Geelong wedding photo booth, Tarneit wedding photobooth, bridal shower photo booth Melbourne, engagement party photo booth hire"
-        />
-
-        <link
-          rel="canonical"
-          href="https://www.photoboothwithshan.com.au/weddings"
-        />
-
-        {/* Open Graph */}
-        <meta property="og:title" content="Wedding Photo Booth Hire Melbourne 💍 | The Shan Booth" />
-        <meta
-          property="og:description"
-          content="Wedding photo booth hire across Melbourne & Geelong. Unlimited prints, premium props & instant sharing."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://www.photoboothwithshan.com.au/weddings" />
-        <meta
-          property="og:image"
-          content="https://www.photoboothwithshan.com.au/images/wedding.webp"
-        />
-
-        {/* Twitter */}
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Wedding Photo Booth Hire Melbourne 💍" />
-        <meta
-          name="twitter:description"
-          content="Book an elegant wedding photo booth with unlimited prints & instant sharing. Servicing Melbourne, Geelong & Tarneit."
-        />
-        <meta
-          name="twitter:image"
-          content="https://www.photoboothwithshan.com.au/images/wedding2.webp"
-        />
-
-        {/* ✅ CORRECT Schema for Wedding Page (Service + LocalBusiness) */}
-        <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: `
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "name": "Wedding Photo Booth Hire Melbourne",
-            "description": "Wedding photo booth hire across Melbourne, Geelong and Tarneit with unlimited prints, premium props and instant digital sharing.",
-            "serviceType": "Wedding Photo Booth Hire",
-            "provider": {
-              "@type": "LocalBusiness",
-              "name": "The Shan Booth",
-              "url": "https://www.photoboothwithshan.com.au",
-              "address": {
-                "@type": "PostalAddress",
-                "addressRegion": "VIC",
-                "addressCountry": "AU"
-              }
-            },
-            "areaServed": [
-              "Melbourne",
-              "Geelong",
-              "Tarneit"
-            ],
-            "offers": {
-              "@type": "Offer",
-              "priceCurrency": "AUD",
-              "availability": "https://schema.org/InStock"
-            }
-          }
-          ` }}
-      />
-      </Head>
-
-      {/* ✅ Landing Page Content */}
-      <div className="rd rd-landing wedding-landing">
-        {/* Floating Wedding Strips */}
-        <div className="floating-strip left-strip">
-          <img src={WeddingStrip} alt="Wedding photobooth strip Melbourne" />
-        </div>
-
-        <h1>Wedding Photo Booth Hire Melbourne – The Shan Booth</h1>
-
-        <p>
-          Your wedding day deserves unforgettable memories.{" "}
-          <strong>The Shan Booth</strong> provides elegant{" "}
-          <strong>wedding photo booth hire in Melbourne</strong>,<br /> giving your
-          guests instant prints, digital sharing, and keepsakes you’ll cherish
-          forever.
-        </p>
-
-        {/* Gallery */}
-        <div className="wedding-gallery">
-          <img
-            src={weddingImg}
-            alt="Wedding photobooth hire Melbourne reception"
-            loading="lazy"
-          />
-          <img
-            src={weddingImg2}
-            alt="Guests enjoying elegant wedding photobooth"
-            loading="lazy"
-          />
-        </div>
-
-        {/* Why Choose Us */}
-        <div className="wedding-section">
-          <h2>💍 Why Choose Our Wedding Photo Booth?</h2>
-          <ul className="feature-list">
-            <li>✨ <strong>Elegant Backdrops & Classy Props</strong> – Designed to match your wedding theme.</li>
-            <li>✨ <strong>Unlimited Prints & Digital Copies</strong> – Guests take one home, couples get them all.</li>
-            <li>✨ <strong>Perfect for Weddings & Bridal Events</strong> – Receptions, engagements & bridal showers.</li>
-            <li>✨ <strong>Servicing Melbourne, Geelong & Tarneit</strong> – Full delivery, setup & pack-down included.</li>
-          </ul>
-        </div>
-
-        {/* Packages */}
-        <div className="wedding-section">
-          <h2>📸 Wedding Photo Booth Packages</h2>
-          <div className="package-list">
-            <div className="package-item">
-              <h3>2-Hour Wedding Package</h3>
-              <p>Ideal for intimate weddings and smaller receptions.</p>
-            </div>
-            <div className="package-item">
-              <h3>3–4 Hour Premium Package</h3>
-              <p>Our most popular option for Melbourne weddings.</p>
-            </div>
-            <div className="package-item">
-              <h3>Full Event Package</h3>
-              <p>From start to finish – unlimited photos and fun all night.</p>
-            </div>
-          </div>
-          <p className="hint-text">
-            💡 Custom photo templates, guestbooks & personalised prints available.
-          </p>
-        </div>
-
-        {/* Areas */}
-        <div className="wedding-section">
-          <h2>📍 Areas We Service</h2>
-          <ul className="areas-list">
-            <li>Melbourne & surrounding suburbs</li>
-            <li>Geelong</li>
-            <li>Tarneit & Western suburbs</li>
-          </ul>
-        </div>
-
-        <div className="wedding-section">
-          <h2>💍 Book Early for Weddings & Celebrations</h2>
-          <p>
-            Wedding seasons fill up quickly! Secure your photo booth early to make sure your special day is perfectly captured.
-          </p>
-          <h3 className="available-title">📅 Perfect for:</h3>
-          <ul className="available-list">
-            <li>Weddings</li>
-            <li>Engagement parties</li>
-            <li>Bridal showers</li>
-            <li>Hen’s & Buck’s parties</li>
-            <li>Anniversary celebrations</li>
-          </ul>
-        </div>
-
-        {/* FAQ Section (SEO BOOST) */}
-        <div className="wedding-section">
-          <h2>❓ Wedding Photo Booth Hire FAQs</h2>
-
-          <h3>How long should I book a wedding photo booth for?</h3>
-          <p>
-            Most Melbourne weddings book a 3–4 hour package to capture peak guest
-            activity after dinner and speeches.
-          </p>
-
-          <h3>Do wedding photo booths suit formal weddings?</h3>
-          <p>
-            Absolutely. Our elegant backdrops and classy props are designed to
-            blend seamlessly with formal wedding receptions.
-          </p>
-
-          <h3>Do we receive digital copies of the photos?</h3>
-          <p>
-            Yes! You receive all photos digitally after the event, plus guests
-            get instant prints on the night.
-          </p>
-        </div>
-
-        <p className="hint-text">📚 Helpful guides: <a href="/blog/wedding-photo-booth-ideas">wedding photo booth ideas</a> · <a href="/blog/open-vs-enclosed-photo-booth">open vs enclosed booths</a> · <a href="/blog/photobooth-cost-australia">2026 price guide</a></p>
-
-        {/* CTA */}
-        <div className="cta-center">
-          <a href="/booking" className="cta-btn">
-            Book Your Wedding Photo Booth Today
-          </a>
-        </div>
-
-        {/* SEO Keywords */}
-        <div className="seo-keywords" aria-hidden="false">
-          <strong>Popular searches:</strong> wedding photo booth hire Melbourne •
-          elegant wedding photo booth Geelong • Tarneit wedding photobooth •
-          bridal shower photo booth Melbourne • engagement party photo booth hire
-        </div>
-
-        <div className="floating-strip right-strip">
-          <img loading="lazy" decoding="async" src={WeddingStrip} alt="Wedding photobooth strip hire Melbourne" />
-        </div>
-      </div>
+      Your guests will talk about the speeches, the food and the dance floor. The photo booth is where they make the
+      memories they take home. The Shan Booth brings a professional booth, a friendly attendant and unlimited prints
+      to weddings across Melbourne, Geelong and the Surf Coast.
     </>
-  );
+  ),
+  images: [
+    {
+      src: "/images/wedding.webp",
+      alt: "Bride and groom laughing in the wedding photo booth with a LOVE sign",
+      width: 1000,
+      height: 672,
+    },
+    {
+      src: "/images/wedding2.webp",
+      alt: "Bride holding her bouquet next to the groom with heart props in the photo booth",
+      width: 1000,
+      height: 672,
+    },
+  ],
+  sections: [
+    {
+      heading: "Why couples choose us",
+      content: (
+        <ul className="feature-list">
+          <li>
+            <strong>A real camera and studio lighting</strong>, so strips look sharp even in a dim reception room
+          </li>
+          <li>
+            <strong>Unlimited prints</strong> designed to match your invitations
+          </li>
+          <li>
+            <strong>A printed guest book</strong> where guests stick in a strip and write you a message
+          </li>
+          <li>
+            <strong>An online gallery and USB</strong> of every photo
+          </li>
+          <li>
+            <strong>A friendly attendant</strong> who sets up, runs the booth and packs down
+          </li>
+          <li>
+            <strong>Free delivery and setup</strong> within 40 km
+          </li>
+        </ul>
+      ),
+    },
+    {
+      heading: "Booking an autumn wedding?",
+      content: (
+        <p>
+          March, April and May are Melbourne's busiest wedding months, and Saturdays go first. Send us your venue and
+          timing and we'll confirm availability.
+        </p>
+      ),
+    },
+    {
+      heading: "Venues and areas",
+      content: (
+        <>
+          <p>
+            We cover greater Melbourne, Geelong, the Bellarine, the Mornington Peninsula and the Yarra Valley. Travel
+            beyond 40 km is quoted upfront.
+          </p>
+          <p className="hint-text">
+            Planning guides: <a href="/blog/wedding-photo-booth-ideas">wedding photo booth ideas</a> ·{" "}
+            <a href="/blog/open-vs-enclosed-photo-booth">open vs enclosed booths</a> ·{" "}
+            <a href="/blog/photobooth-cost-australia">photo booth price guide</a>
+          </p>
+        </>
+      ),
+    },
+  ],
+  packages: {
+    heading: "Wedding packages",
+    hours: [3, 4, 5],
+    notes: {
+      3: "Unlimited prints, props, a custom strip, an online gallery and an attendant.",
+      4: "Adds a printed guest book and a free USB. Our most booked package for weddings.",
+      5: "From cocktail hour to the last dance. Enclosed or glam booth and custom backdrops available.",
+    },
+  },
+  faqHeading: "Wedding photo booth FAQs",
+  faqs: [
+    {
+      q: "How many hours do we need?",
+      a: "Three to four hours suits most receptions. Start the booth after dinner is served, when guests are relaxed and ready for photos.",
+    },
+    {
+      q: "How much space does the photo booth need?",
+      a: "About 3 m x 3 m of flat floor near a power point, indoors or under cover.",
+    },
+    {
+      q: "Can the strips match our theme?",
+      a: "Yes. Send us your invitation or your colours and we will design the strip to match, with your names and wedding date.",
+    },
+    {
+      // TODO(Darshan): once a public liability certificate is confirmed, add that we can send it to the venue.
+      q: "Does the venue need anything from us?",
+      a: "Just the space near a power point and access for setup before guests arrive. Tell us your venue's requirements and we will work directly with their coordinator.",
+    },
+    {
+      q: "When should we book?",
+      a: "As soon as your date is set. Autumn Saturdays book out months ahead.",
+    },
+  ],
+  related: [
+    { href: "/engagement-party-photo-booth-hire-melbourne", label: "Engagement party photo booth hire" },
+    { href: "/backdrop", label: "Wedding backdrops, including our flower wall" },
+    { href: "/packages", label: "All photo booth packages" },
+  ],
 };
 
-export default WeddingLanding;
+export default function WeddingLanding() {
+  return <EventLanding page={PAGE} />;
+}

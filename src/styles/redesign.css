@@ -1172,3 +1172,11 @@ main.rd-landing,
 .rd-landing .event-crumbs a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .rd-landing .event-crumbs span[aria-hidden] { margin: 0 4px; }
 .rd-landing > p + .event-cta-top { margin: -16px auto 40px; }
+/* The shared list style makes each <li> a flex row, which splits mixed text, <strong> and links
+   into columns. On template pages, let the text flow and pin the bullet instead. */
+.rd-landing.event-landing .feature-list li,
+.rd-landing.event-landing .areas-list li {
+  display: block; position: relative; padding-left: 1.5em;
+}
+.rd-landing.event-landing .feature-list li::before { position: absolute; left: 0; top: 0; }
+.rd-landing.event-landing .areas-list li::before { position: absolute; left: .25em; top: 0; }

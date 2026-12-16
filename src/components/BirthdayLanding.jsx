@@ -1,169 +1,140 @@
-import Head from "next/head";
-import { QUICK_QUOTE_URL } from "../lib/siteLinks";
-import { serviceSchema, JsonLd } from "../lib/serviceSchema";
-const birthdayBackdrop = '/images/joyful-young-man-wearing-party-hat-gestures-call-me-sign-standing-with-smiling-young-girl-wearing-party-hat-holding-birthday-cake-gesturing-call-me-sign-isolated-pink-wall.webp';
-const birthdayBackdrop2 = '/images/smiling-young-man-wearing-party-hat-surprised-young-girl-holds-hands-together-isolated-pink-wall.webp';
-const birthdayStrip = '/images/birthdaystrip.webp';
+import Link from "next/link";
+import EventLanding from "./EventLanding";
 
-const BirthdayLanding = () => {
-  return (
+const PAGE = {
+  path: "/birthday",
+  title: "Birthday Photo Booth Hire Melbourne | The Shan Booth",
+  description:
+    "Birthday photo booths for 18ths, 21sts, kids’ parties & milestones in Melbourne & Geelong. Unlimited prints, fun props & an attendant. From $390.",
+  h1: "Birthday Photo Booth Hire in Melbourne",
+  crumb: "Birthdays",
+  serviceType: "Birthday Party Photo Booth Hire",
+  ctaLabel: "Get a birthday quote",
+  intro: (
     <>
-      <Head>
-        <title>Birthday Photo Booth Hire Melbourne | The Shan Booth</title>
-        <meta
-          name="description"
-          content="Birthday photo booths for 18ths, 21sts, kids’ parties & milestones in Melbourne & Geelong. Unlimited prints, fun props & an attendant. From $390."
-          key="description"
-        />
-        <meta
-          name="keywords"
-          content="birthday photo booth hire Melbourne, 18th birthday photobooth, 21st party photo booth, kids party booth Melbourne, milestone birthday photobooth Geelong, birthday party photo booth Grovedale"
-        />
-        <link rel="canonical" href="https://www.photoboothwithshan.com.au/birthday" />
-
-        <meta property="og:title" content="Birthday Photo Booth Hire Melbourne 🎉 | The Shan Booth" />
-        <meta
-          property="og:description"
-          content="Fun, laughter & unlimited prints! Book your birthday photobooth in Melbourne or Geelong today."
-        />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://www.photoboothwithshan.com.au/birthday" />
-        <meta property="og:image" content="https://www.photoboothwithshan.com.au/images/joyful-young-man-wearing-party-hat-gestures-call-me-sign-standing-with-smiling-young-girl-wearing-party-hat-holding-birthday-cake-gesturing-call-me-sign-isolated-pink-wall.webp" />
-
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta
-          name="twitter:title"
-          content="Birthday Party Photo Booth Hire Melbourne 🎈 | The Shan Booth"
-        />
-        <meta
-          name="twitter:description"
-          content="Make your birthday unforgettable with props, lights & laughter from The Shan Booth."
-        />
-        <meta
-          name="twitter:image"
-          content="https://www.photoboothwithshan.com.au/images/joyful-young-man-wearing-party-hat-gestures-call-me-sign-standing-with-smiling-young-girl-wearing-party-hat-holding-birthday-cake-gesturing-call-me-sign-isolated-pink-wall.webp"
-        />
-
-        {/* Improved Event Schema */}
-        <JsonLd
-          data={serviceSchema({
-            name: "Birthday Photo Booth Hire Melbourne",
-            serviceType: "Birthday Party Photo Booth Hire",
-            description: "Photo booth hire for birthday parties in Melbourne, Geelong & Grovedale. Fun props, unlimited prints, and vibrant backdrops for every age.",
-            path: "/birthday",
-            image: "/images/joyful-young-man-wearing-party-hat-gestures-call-me-sign-standing-with-smiling-young-girl-wearing-party-hat-holding-birthday-cake-gesturing-call-me-sign-isolated-pink-wall.webp",
-            areas: ["Melbourne", "Geelong", "Grovedale"],
-            highPrice: 860,
-          })}
-        />
-      </Head>
-
-      <div className="rd rd-landing birthday-landing">
-        <div className="floating-strip left-strip">
-          <img src={birthdayStrip} alt="Birthday photostrip design" />
-        </div>
-
-        <h1>Birthday Photo Booths That Make Memories 🎂</h1>
-        <p>
-          Birthdays deserve more than cake — they deserve memories! 
-          The Shan Booth brings the <strong>fun, laughter, and photo magic</strong> to every celebration, 
-          whether it’s an <strong>18th</strong>, <strong>21st</strong>, or <strong>family birthday bash</strong>.
-        </p>
-
-        <div className="birthday-gallery">
-          <img src={birthdayBackdrop} alt="Party guests enjoying photobooth" loading="lazy" />
-          <img src={birthdayBackdrop2} alt="Birthday photobooth backdrop setup" loading="lazy" />
-        </div>
-
-        <div className="birthday-section">
-          <h2>🎈 What Makes Our Booths Party-Perfect</h2>
-          <ul className="feature-list">
-            <li>✨ <strong>Party Props & Themes</strong> – Hats, glasses & fun filters to match your vibe.</li>
-            <li>✨ <strong>Unlimited Prints</strong> – Everyone leaves with a photo memory in hand.</li>
-            <li>✨ <strong>Instant Digital Sharing</strong> – Send snaps directly to phones or socials.</li>
-            <li>✨ <strong>Fits Any Venue</strong> – Homes, halls, rooftops or event spaces.</li>
-          </ul>
-        </div>
-
-        <div className="birthday-section">
-          <h2>🎉 Birthday Packages</h2>
-          <div className="package-list">
-            <div className="package-item">
-              <h3>2-Hour Mini Party</h3>
-              <p>Great for kids’ birthdays or intimate gatherings.</p>
-            </div>
-            <div className="package-item">
-              <h3>3–4 Hour Celebration</h3>
-              <p>Our most popular for 18ths & 21sts. Non-stop photos and laughter!</p>
-            </div>
-            <div className="package-item">
-              <h3>All-Night Bash</h3>
-              <p>Perfect for milestone birthdays with guests who love a good photo moment.</p>
-            </div>
-          </div>
-        </div>
-
-        <div className="birthday-section">
-          <h2>☀️ Summer 2026 Birthday Party Season</h2>
-          <p>
-            November to February is peak birthday party season in Melbourne. With longer evenings, backyard
-            parties and school holidays starting after <strong>Friday 18 December</strong>, December weekends
-            fill quickly because they overlap with Christmas parties and graduations. January and February
-            weekends usually have more availability.
-          </p>
-          <ul className="feature-list">
-            <li>🧒 <strong>Kids' parties</strong> – 2-hour open booth, big props, a photo strip as the party favour</li>
-            <li>🥂 <strong>18ths</strong> – Glam or open booth for 3 hours, from arrivals to the cake</li>
-            <li>🔑 <strong>21sts</strong> – Glam Booth plus a guest book (included with 4- and 5-hour packages)</li>
-            <li>🎂 <strong>30th, 40th, 50th+</strong> – the enclosed booth gets even shy guests involved</li>
-          </ul>
-          <p>
-            More ideas by age are in our{" "}
-            <a href="/blog/birthday-photo-booth-ideas">birthday photo booth ideas guide</a>. Prices start at
-            <strong> $390 for 2 hours</strong>. See your exact price with our <a href={QUICK_QUOTE_URL}>quick quote</a>.
-          </p>
-        </div>
-
-        <div className="birthday-section">
-          <h2>📍 Service Areas</h2>
-          <ul className="areas-list">
-            <li>Melbourne Metro & Suburbs</li>
-            <li>Geelong & Grovedale</li>
-            <li>Werribee & Tarneit</li>
-          </ul>
-        </div>
-
-        <div className="birthday-section">
-          <h2>🎉 Book Early for Birthday Celebrations</h2>
-          <p>
-            Birthday dates book out fast! Secure your photo booth early to capture fun memories from your special celebration.
-          </p>
-          <h3 className="available-title">📅 Perfect for:</h3>
-          <ul className="available-list">
-            <li>Sweet 16 parties</li>
-            <li>18th & 21st birthdays</li>
-            <li>Kids’ birthday parties</li>
-            <li>Adult milestone birthdays</li>
-            <li>Surprise birthday celebrations</li>
-          </ul>
-        </div>
-
-
-        <div className="cta-center">
-          <a href="/booking" className="cta-btn">Book Birthday Booth</a>
-          <a href={QUICK_QUOTE_URL} className="cta-btn">Get a Party Quote</a>
-        </div>
-
-        <div className="seo-keywords" aria-hidden="true">
-          birthday photo booth hire Melbourne • 18th birthday photo booth • 21st birthday booth Geelong • kids party photo booth Grovedale
-        </div>
-
-        <div className="floating-strip right-strip">
-          <img loading="lazy" decoding="async" src={birthdayStrip} alt="Birthday photostrip graphic" />
-        </div>
-      </div>
+      Birthdays deserve more than cake. The Shan Booth brings the props, the prints and the laughs to every
+      celebration, from a kids' party in the backyard to an <strong>18th</strong>, a <strong>21st</strong> or a big{" "}
+      <strong>50th</strong>.
     </>
-  );
+  ),
+  images: [
+    {
+      src: "/images/joyful-young-man-wearing-party-hat-gestures-call-me-sign-standing-with-smiling-young-girl-wearing-party-hat-holding-birthday-cake-gesturing-call-me-sign-isolated-pink-wall.webp",
+      alt: "Two friends in party hats holding a birthday cake against a pink wall",
+      width: 1487,
+      height: 1040,
+    },
+    {
+      src: "/images/smiling-young-man-wearing-party-hat-surprised-young-girl-holds-hands-together-isolated-pink-wall.webp",
+      alt: "Friends in party hats smiling at a birthday celebration",
+      width: 1487,
+      height: 1040,
+    },
+  ],
+  sections: [
+    {
+      heading: "18th and 21st birthdays",
+      content: (
+        <>
+          <p>
+            The two big ones get their own pages, with package advice, ideas and answers for parents and party hosts.
+          </p>
+          <ul className="feature-list">
+            <li>
+              <Link href="/18th-birthday-photo-booth-hire-melbourne">18th birthday photo booth hire</Link>: home
+              parties and halls, a strip with the name and "18", and an attendant all night
+            </li>
+            <li>
+              <Link href="/21st-birthday-photo-booth-hire-melbourne">21st birthday photo booth hire</Link>: themed
+              strips, backdrops and a guest book for speeches night
+            </li>
+          </ul>
+        </>
+      ),
+    },
+    {
+      heading: "Milestone birthdays: 30th to 60th",
+      content: (
+        <ul className="feature-list">
+          <li>
+            <strong>Strips with the name and age</strong> in your party colours
+          </li>
+          <li>
+            <strong>The enclosed booth</strong> gets even shy guests involved
+          </li>
+          <li>
+            <strong>A printed guest book</strong> with the 4-hour package, full of messages from the night
+          </li>
+          <li>
+            <strong>Surprise parties</strong>: we set up before the guest of honour arrives
+          </li>
+        </ul>
+      ),
+    },
+    {
+      heading: "Kids' parties",
+      content: (
+        <p>
+          A 2-hour open booth with big, colourful props is plenty for most kids' parties, and the photo strip makes a
+          great party favour. The attendant stays for the whole booking, and Sweet 16s are popular too. For holiday
+          programs and community events, see our <Link href="/school-holiday">school holiday photo booths</Link>.
+          More ideas by age are in our{" "}
+          <Link href="/blog/birthday-photo-booth-ideas">birthday photo booth ideas guide</Link>.
+        </p>
+      ),
+    },
+    {
+      heading: "Service areas",
+      content: (
+        <ul className="areas-list">
+          <li>Melbourne metro & suburbs</li>
+          <li>
+            <Link href="/photoboothhiregeelong">Geelong & Grovedale</Link>
+          </li>
+          <li>Werribee & Tarneit</li>
+        </ul>
+      ),
+    },
+  ],
+  packages: {
+    heading: "Birthday packages",
+    hours: [2, 3, 4],
+    notes: {
+      2: "Great for kids' parties and home parties: unlimited photos and prints, props, a custom strip and an attendant.",
+      3: "Our most popular choice for 18ths and 21sts. Adds extra prints and an online gallery.",
+      4: "For big milestone parties. Adds a printed guest book and a free USB of every photo.",
+    },
+  },
+  faqHeading: "Birthday photo booth FAQs",
+  faqs: [
+    {
+      q: "Should we choose an open or enclosed booth?",
+      a: "The open booth fits big groups and suits a party crowd. The enclosed booth is more private, which shy guests and late-night crowds love. Both are the same price.",
+    },
+    {
+      q: "Can we add a guest book?",
+      a: "Yes. A printed guest book comes with the 4-hour and 5-hour packages. Guests stick in a strip and write a message for the birthday guest.",
+    },
+    {
+      q: "How much space does the booth need?",
+      a: "About 3 m x 3 m of flat floor near a power point, indoors or under cover outdoors.",
+    },
+    {
+      q: "Can you set up at a restaurant, bar or hall?",
+      a: "Yes. We set up at homes, community halls, function rooms, restaurants and bars across Melbourne and Geelong. Let us know the venue and we will check the space and power with them.",
+    },
+    {
+      q: "When should we book?",
+      a: "As soon as you have a date. Saturdays go first, so four to eight weeks ahead is ideal.",
+    },
+  ],
+  related: [
+    { href: "/18th-birthday-photo-booth-hire-melbourne", label: "18th birthday photo booth hire" },
+    { href: "/21st-birthday-photo-booth-hire-melbourne", label: "21st birthday photo booth hire" },
+    { href: "/packages", label: "All photo booth packages" },
+  ],
 };
 
-export default BirthdayLanding;
+export default function BirthdayLanding() {
+  return <EventLanding page={PAGE} />;
+}

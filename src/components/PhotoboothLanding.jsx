@@ -1,20 +1,41 @@
 import React from "react";
 import Head from "next/head";
 import { QUICK_QUOTE_URL } from "../lib/siteLinks";
+import { faqSchema, breadcrumbSchema, JsonLd } from "../lib/serviceSchema";
 const boothImg = '/images/boothimg4.webp';
 const boothImg2 = '/images/boothimg5.webp';
 const birthdayStrip = '/images/birthdaystrip.webp';
+
+// Visible FAQ and FAQPage schema come from this one array so they can never drift apart.
+const FAQS = [
+  {
+    q: "Which Melbourne suburbs do you cover?",
+    a: "We cover greater Melbourne, from Tarneit, Werribee and Point Cook in the west to the CBD, the inner suburbs, the eastern suburbs, the bayside suburbs and the Mornington Peninsula, plus Geelong. Delivery and setup are free within 40 km.",
+  },
+  {
+    q: "Do you offer 360 or mirror photobooths?",
+    a: "Yes! We offer 360, mirror, glam and open-air photobooths to suit your event.",
+  },
+  {
+    q: "Can photobooths be branded for corporate events?",
+    a: "Yes, we can customise templates, backdrops and digital overlays with logos or branding.",
+  },
+  {
+    q: "Do you travel outside Melbourne?",
+    a: "Yes. We service Geelong, the Bellarine and the Surf Coast as well as greater Melbourne. Travel beyond 40 km is quoted upfront.",
+  },
+];
 
 const PhotoboothLanding = () => {
   return (
     <>
       {/* ✅ SEO + Meta Tags */}
       <Head>
-        <title>Photobooth Hire Melbourne | Weddings, Parties & Corporate</title>
+        <title>Photo Booth Hire Across Melbourne Suburbs | The Shan Booth</title>
 
         <meta
           name="description"
-          content="Professional photobooth hire in Melbourne for weddings, birthdays, Christmas & corporate events. Unlimited prints, props & instant sharing. From $390."
+          content="Photo booth hire across Melbourne suburbs, from Tarneit and Werribee to St Kilda, Box Hill and Frankston. Weddings, birthdays and corporate events. From $390."
           key="description"
         />
 
@@ -26,10 +47,10 @@ const PhotoboothLanding = () => {
         <link rel="canonical" href="https://www.photoboothwithshan.com.au/photoboothhiremelbourne" />
 
         {/* Open Graph */}
-        <meta property="og:title" content="Photobooth Hire Melbourne 📸 | Weddings, Parties & Corporate Events" />
+        <meta property="og:title" content="Photo Booth Hire Across Melbourne Suburbs | The Shan Booth" />
         <meta
           property="og:description"
-          content="Make your event unforgettable with The Shan Booth. Premium photobooth hire Melbourne for weddings, birthdays & corporate events."
+          content="Photo booth hire across Melbourne suburbs, from Tarneit and Werribee to St Kilda, Box Hill and Frankston. Weddings, birthdays and corporate events. From $390."
         />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.photoboothwithshan.com.au/photoboothhiremelbourne" />
@@ -37,10 +58,10 @@ const PhotoboothLanding = () => {
 
         {/* Twitter */}
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Photobooth Hire Melbourne 📸 | Weddings, Parties & Corporate Events" />
+        <meta name="twitter:title" content="Photo Booth Hire Across Melbourne Suburbs | The Shan Booth" />
         <meta
           name="twitter:description"
-          content="Book the best photobooth hire Melbourne today! Unlimited prints, fun props & instant digital sharing."
+          content="Photo booth hire across Melbourne suburbs, from Tarneit and Werribee to St Kilda, Box Hill and Frankston. Weddings, birthdays and corporate events. From $390."
         />
         <meta name="twitter:image" content="https://www.photoboothwithshan.com.au/images/boothimg4.webp" />
 
@@ -67,50 +88,13 @@ const PhotoboothLanding = () => {
           ` }}
       />
 
-        {/* ✅ FAQ Schema */}
-        <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: `
-          {
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "How much does photobooth hire in Melbourne cost?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Photobooth hire Melbourne starts with 2-hour packages. Prices vary depending on booth type, duration, and optional add-ons."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Do you provide wedding photobooths in Melbourne?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Yes, we provide elegant and fun photobooths for weddings, including themed props, custom templates, and unlimited prints."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Do you offer 360 or mirror photobooth hire in Melbourne?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "Absolutely! We offer open-air, 360, glam, and mirror photobooths to suit your event style."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "Which areas do you service?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "We service Melbourne CBD & suburbs, Geelong, Tarneit, Point Cook, and surrounding western suburbs."
-                }
-              }
-            ]
-          }
-          ` }}
-      />
+        <JsonLd data={faqSchema(FAQS)} />
+        <JsonLd
+          data={breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Photo booth hire across Melbourne", path: "/photoboothhiremelbourne" },
+          ])}
+        />
       </Head>
 
       {/* PAGE CONTENT */}
@@ -120,10 +104,17 @@ const PhotoboothLanding = () => {
         </div>
 
         {/* MAIN TITLE */}
-        <h1>Photobooth Hire Melbourne – Christmas, Weddings, Parties & Events</h1>
+        <h1>Photo Booth Hire Across Melbourne</h1>
 
         <div className="photobooth-section">
-          <h2>Looking for the <strong>best photobooth hire Melbourne</strong>?</h2>
+          <h2>Photo booths delivered to every corner of Melbourne</h2>
+          <p>
+            We are based in Tarneit and set up across greater Melbourne every week, from backyards in the west to
+            function rooms in the CBD, the eastern suburbs, bayside and the Mornington Peninsula. Delivery, setup and
+            pack-down are free within 40 km, and travel beyond that is quoted upfront. Find your area below, or see our{" "}
+            <a href="/photoboothhiregeelong">Geelong photo booth hire</a> page if you are celebrating down the coast.
+          </p>
+          <br />
           <p>
             The Shan Booth offers <strong>modern, affordable, and stylish photobooth rentals</strong> for every occasion — from <strong>weddings</strong> and <strong>birthday parties</strong> to <strong>corporate events</strong> and <strong>school functions</strong>. Enjoy <strong>unlimited prints</strong>, <strong>fun props</strong>, and <strong>instant digital sharing</strong> for your guests.
           </p>
@@ -142,6 +133,28 @@ const PhotoboothLanding = () => {
         <div className="photobooth-gallery">
           <img src={boothImg} alt="Photobooth setup at Melbourne event" loading="lazy" />
           <img src={boothImg2} alt="Guests using props at Melbourne photobooth" loading="lazy" />
+        </div>
+
+        {/* Areas */}
+        <div className="photobooth-section">
+          <h2>📍 Melbourne Suburbs We Cover</h2>
+          <ul className="areas-list">
+            <li>Melbourne CBD & Suburbs</li>
+            <li>Tarneit & Point Cook</li>
+            <li>Werribee & Hoppers Crossing</li>
+            <li><a href="/photoboothhiregeelong">Geelong & Grovedale</a></li>
+            <li>Footscray & Sunshine</li>
+            <li>St Kilda & South Yarra</li>
+            <li>Brighton & Elwood</li>
+            <li>Richmond & Hawthorn</li>
+            <li>Collingwood & Fitzroy</li>
+            <li>Northcote & Thornbury</li>
+            <li>Glen Waverley & Mount Waverley</li>
+            <li>Box Hill & Blackburn</li>
+            <li>Mordialloc & Mentone</li>
+            <li>Frankston & Mornington Peninsula</li>
+            <li>Clayton & Dandenong</li>
+          </ul>
         </div>
 
         {/* Why Choose */}
@@ -221,39 +234,15 @@ const PhotoboothLanding = () => {
           </ol>
         </div>
 
-        {/* Areas */}
-        <div className="photobooth-section">
-          <h2>📍 Areas We Cover</h2>
-          <ul className="areas-list">
-            <li>Melbourne CBD & Suburbs</li>
-            <li>Tarneit & Point Cook</li>
-            <li>Werribee & Hoppers Crossing</li>
-            <li>Geelong & Grovedale</li>
-            <li>Footscray & Sunshine</li>
-            <li>St Kilda & South Yarra</li>
-            <li>Brighton & Elwood</li>
-            <li>Richmond & Hawthorn</li>
-            <li>Collingwood & Fitzroy</li>
-            <li>Northcote & Thornbury</li>
-            <li>Glen Waverley & Mount Waverley</li>
-            <li>Box Hill & Blackburn</li>
-            <li>Mordialloc & Mentone</li>
-            <li>Frankston & Mornington Peninsula</li>
-            <li>Clayton & Dandenong</li>
-          </ul>
-        </div>
-
         {/* FAQ */}
         <div className="photobooth-section faq-section">
           <h2>❓ Frequently Asked Questions</h2>
-          <h3>Do you offer 360 or Mirror Photobooths?</h3>
-          <p>Yes! We offer 360, mirror, glam & open-air photobooths to suit your event.</p>
-
-          <h3>Can photobooths be branded for corporate events?</h3>
-          <p>Yes, we can customize templates, backdrops, and digital overlays with logos or branding.</p>
-
-          <h3>Do you travel outside Melbourne?</h3>
-          <p>Yes! We service Geelong, Tarneit, and surrounding suburbs in addition to Melbourne CBD.</p>
+          {FAQS.map((f) => (
+            <React.Fragment key={f.q}>
+              <h3>{f.q}</h3>
+              <p>{f.a}</p>
+            </React.Fragment>
+          ))}
         </div>
 
         {/* Contact & Location */}

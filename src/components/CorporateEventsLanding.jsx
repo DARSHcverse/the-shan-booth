@@ -1,6 +1,7 @@
 import React from "react";
 import Head from "next/head";
 import { QUICK_QUOTE_URL } from "../lib/siteLinks";
+import { serviceSchema, breadcrumbSchema, JsonLd } from "../lib/serviceSchema";
 const corporateImg1 = '/images/coperateimg.webp';
 const corporateImg2 = '/images/photobooth.webp';
 const corporateStrip = '/images/coporatestrip.webp';
@@ -9,7 +10,7 @@ const CorporateEventsLanding = () => {
   return (
     <>
       <Head>
-        <title>Corporate Photo Booth Hire Melbourne | The Shan Booth</title>
+        <title>Corporate Event Photo Booth Hire Melbourne | Branded Prints | The Shan Booth</title>
         <meta
           name="description"
           content="Branded photo booths for business functions, product activations, conferences & award nights in Melbourne & Geelong. Custom overlays & instant prints."
@@ -27,7 +28,7 @@ const CorporateEventsLanding = () => {
         {/* Open Graph */}
         <meta
           property="og:title"
-          content="Corporate Photo Booth Hire Melbourne | The Shan Booth"
+          content="Corporate Event Photo Booth Hire Melbourne | Branded Prints | The Shan Booth"
         />
         <meta
           property="og:description"
@@ -47,7 +48,7 @@ const CorporateEventsLanding = () => {
         <meta name="twitter:card" content="summary_large_image" />
         <meta
           name="twitter:title"
-          content="Corporate Photo Booth Hire Melbourne | The Shan Booth"
+          content="Corporate Event Photo Booth Hire Melbourne | Branded Prints | The Shan Booth"
         />
         <meta
           name="twitter:description"
@@ -59,33 +60,24 @@ const CorporateEventsLanding = () => {
         />
 
         {/* Schema.org JSON-LD */}
-        <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: `
-          {
-            "@context": "https://schema.org",
-            "@type": "Service",
-            "serviceType": "Corporate Photo Booth Hire",
-            "provider": {
-              "@type": "Organization",
-              "name": "The Shan Booth",
-              "url": "https://www.photoboothwithshan.com.au"
-            },
-            "areaServed": [
-              {
-                "@type": "Place",
-                "name": "Melbourne"
-              },
-              {
-                "@type": "Place",
-                "name": "Geelong"
-              }
-            ],
-            "description": "Corporate photo booth hire for product launches, trade shows, and office celebrations in Melbourne & Geelong. Includes branding, instant prints, and digital sharing.",
-            "image": "https://www.photoboothwithshan.com.au/images/coperateimg.webp"
-          }
-          ` }}
-      />
+        <JsonLd
+          data={serviceSchema({
+            name: "Corporate Event Photo Booth Hire Melbourne",
+            serviceType: "Corporate Photo Booth Hire",
+            description:
+              "Corporate photo booth hire for brand activations, product launches, cultural celebrations, EOFY and end-of-year parties in Melbourne and Geelong, with branded prints and digital sharing.",
+            path: "/corporate-events",
+            image: "/images/coperateimg.webp",
+            highPrice: 800,
+          })}
+        />
+        <JsonLd
+          data={breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Events", path: "/events" },
+            { name: "Corporate events", path: "/corporate-events" },
+          ])}
+        />
       </Head>
 
       <div className="rd rd-landing corporate-landing">
@@ -204,24 +196,38 @@ const CorporateEventsLanding = () => {
         </div>
 
         <div className="corporate-section">
-          <h2>🎄 End-of-Year 2026: The Corporate Party Calendar</h2>
+          <h2>Brand activations and launches</h2>
           <p>
-            Christmas Day 2026 falls on a <strong>Friday</strong>, and the Boxing Day public holiday moves to
-            <strong> Monday 28 December</strong>. With most workplaces winding down by Wednesday 23 December,
-            nearly every work Christmas party lands in the first three weeks of December:
+            A photo booth gives people a reason to stop at your stand. We print your logo, colours and campaign
+            hashtag on every strip and start-up screen, place the booth where foot traffic is heaviest, and our
+            attendant invites passers-by in so the line keeps moving. Every guest walks away holding your brand,
+            and you get every photo afterwards for your socials and campaign wrap-up.
           </p>
           <ul className="feature-list">
-            <li>🗓️ <strong>Thu 3 &amp; Fri 4 December</strong> – early-season parties and client functions</li>
-            <li>🗓️ <strong>Thu 10 &amp; Fri 11 December</strong> – the peak corporate week, first to book out</li>
-            <li>🗓️ <strong>Thu 17 &amp; Fri 18 December</strong> – the last practical party dates before Christmas</li>
-            <li>🗓️ <strong>Fri 27 November</strong> – a popular overflow date for teams booking late</li>
+            <li>Product launches, store openings and shopping centre activations</li>
+            <li>Trade shows, expos and conference stands</li>
+            <li>Branded backdrops that match your media wall</li>
           </ul>
+        </div>
+
+        <div className="corporate-section">
+          <h2>Lunar New Year and cultural events for teams</h2>
           <p>
-            Long lunches and midweek afternoon events are much easier to book than Friday nights. If your team
-            is flexible, a Tuesday or Wednesday lunch in December usually gets your first choice of booth.
-            For the full timeline see our{" "}
-            <a href="/blog/end-of-year-party-planning">end-of-year party planning guide</a>, our{" "}
-            <a href="/christmas">Christmas photo booth packages</a>, and the latest{" "}
+            More Melbourne workplaces now mark Lunar New Year, Diwali, Eid and Holi with their teams. A booth with
+            bilingual strips and props for the occasion brings everyone together, and the photos are great for your
+            internal channels. Lunar New Year 2027 begins on Saturday 6 February, so team lunches and functions fall in
+            the first two weeks of February. See our{" "}
+            <a href="/lunar-new-year-photo-booth-hire-melbourne">Lunar New Year photo booth hire</a> page for
+            details.
+          </p>
+        </div>
+
+        <div className="corporate-section">
+          <h2>End of financial year parties</h2>
+          <p>
+            June is the second party season for many businesses. The 2026–27 financial year ends on Wednesday
+            30 June 2027, so EOFY parties and client thank-you nights cluster in the second half of June. Friday
+            nights go first, so book in April or May to get your preferred date. For more ideas, read our{" "}
             <a href="/blog/corporate-event-trends">corporate photo booth trends</a>.
           </p>
         </div>

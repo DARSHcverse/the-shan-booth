@@ -66,7 +66,7 @@ const HomePage = () => {
     "url": "https://www.photoboothwithshan.com.au/",
     "logo": "https://www.photoboothwithshan.com.au/images/logo.png",
     "image": "https://www.photoboothwithshan.com.au/images/photobooth.webp",
-    "description": "The Shan Booth provides premium photo booth hire in Melbourne with open booths, glam booths, enclosed booths, 360 video booths, and audio guest books. Perfect for weddings, graduations, corporate events, and Christmas parties.",
+    "description": "The Shan Booth provides premium photo booth hire in Melbourne with open booths, glam booths, enclosed booths, 360 video booths, and audio guest books. Perfect for weddings, birthdays, school formals, graduations and corporate events.",
     "telephone": "+61 414 521 425",
     "email": "mailto:theshanbooth@gmail.com",
     "priceRange": "$$",
@@ -176,12 +176,12 @@ const HomePage = () => {
         <title>Photo Booth Hire Melbourne | The Shan Booth</title>
         <meta
           name="description"
-          content="Affordable photo booth hire Melbourne for weddings, school graduations, corporate events & Christmas parties. Book our open, glam, magic mirror & 360 booths today!"
+          content="Photo booth hire in Melbourne for weddings, 21sts, formals, deb balls and corporate events. Open, glam and enclosed booths with unlimited prints. From $390."
           key="description"
         />
         <meta
           name="keywords"
-          content="photobooth hire melbourne, photo booth hire Melbourne, wedding photo booth Melbourne, corporate event photo booth Melbourne, school graduation photo booth, Christmas party photo booth Melbourne, glam booth hire, magic mirror photo booth Melbourne, 360 booth hire Melbourne, open photo booth hire, enclosed photo booth hire"
+          content="photobooth hire melbourne, photo booth hire Melbourne, wedding photo booth Melbourne, corporate event photo booth Melbourne, school graduation photo booth, 21st birthday photo booth Melbourne, school formal photo booth Melbourne, glam booth hire, magic mirror photo booth Melbourne, 360 booth hire Melbourne, open photo booth hire, enclosed photo booth hire"
         />
         <meta name="author" content="The Shan Booth" />
         <meta name="robots" content="index, follow" />
@@ -192,7 +192,7 @@ const HomePage = () => {
         <meta property="og:title" content="Photo Booth Hire Melbourne | Weddings, Graduations & Events" />
         <meta
           property="og:description"
-          content="Affordable photo booth hire in Melbourne for weddings, school events, corporate functions & Christmas parties. Fun props, instant prints & 360 booths!"
+          content="Photo booth hire in Melbourne for weddings, 21sts, formals, deb balls and corporate events. Open, glam and enclosed booths with unlimited prints. From $390."
         />
         <meta property="og:url" content="https://www.photoboothwithshan.com.au/" />
         <meta property="og:site_name" content="The Shan Booth" />
@@ -203,7 +203,7 @@ const HomePage = () => {
         <meta name="twitter:title" content="Photo Booth Hire Melbourne | Weddings, Graduations & Events" />
         <meta
           name="twitter:description"
-          content="Book affordable photo booth hire Melbourne – weddings, school graduations, Christmas parties & corporate events. Choose open, glam, magic mirror & 360 booths."
+          content="Photo booth hire in Melbourne for weddings, 21sts, formals, deb balls and corporate events. Open, glam and enclosed booths with unlimited prints. From $390."
         />
         <meta name="twitter:image" content="https://www.photoboothwithshan.com.au/images/photobooth.webp" />
         <meta name="twitter:creator" content="@TheShanBooth" />
@@ -319,7 +319,7 @@ const HomePage = () => {
             <ul>
               <li><span className="rd-ck">✓</span><span><b>Unlimited instant prints</b> plus a shared online gallery for every guest</span></li>
               <li><span className="rd-ck">✓</span><span><b>Custom-designed photo strips</b> matched to your event theme</span></li>
-              <li><span className="rd-ck">✓</span><span><b>WWCC-cleared attendants</b> — safe and school-event ready</span></li>
+              <li><span className="rd-ck">✓</span><span><b>Friendly, experienced attendants</b> — safe and school-event ready</span></li>{/* TODO(Darshan): restore "WWCC-cleared attendants" once Working with Children Checks are confirmed. */}
               <li><span className="rd-ck">✓</span><span><b>Free delivery, setup &amp; pack-down</b> within 40km of Melbourne</span></li>
             </ul>
           </div>
@@ -333,7 +333,7 @@ const HomePage = () => {
             <span className="rd-eyebrow">Any occasion</span>
             <h2>Plan Your Next Event With The Shan Booth</h2>
             <p>
-              From intimate weddings to massive school graduations and corporate Christmas parties,
+              From intimate weddings and 21sts to school formals and corporate functions,
               we’ve got a tailored photo booth experience for every celebration across Melbourne.
             </p>
           </div>
@@ -348,11 +348,11 @@ const HomePage = () => {
             </article>
             <article className="rd-card rd-reveal" onClick={() => router.push('/corporate-events')} role="link" tabIndex={0}
               onKeyDown={(e) => e.key === 'Enter' && router.push('/corporate-events')} style={{ cursor: 'pointer' }}>
-              <div className="rd-cb"><h3>Corporate &amp; Christmas Events</h3><p>Branded templates, team-building fun and end-of-year memories for staff and clients across Melbourne.</p><span className="rd-go">Corporate Event Options <span className="rd-ar">→</span></span></div>
+              <div className="rd-cb"><h3>Corporate Events</h3><p>Branded templates, brand activations and team celebrations for staff and clients across Melbourne.</p><span className="rd-go">Corporate Event Options <span className="rd-ar">→</span></span></div>
             </article>
             <article className="rd-card rd-reveal" onClick={() => router.push('/graduation')} role="link" tabIndex={0}
               onKeyDown={(e) => e.key === 'Enter' && router.push('/graduation')} style={{ cursor: 'pointer' }}>
-              <div className="rd-cb"><h3>Graduations &amp; Formals</h3><p>Grade 6, Year 10 &amp; Year 12 celebrations with WWCC-cleared attendants and age-appropriate fun.</p><span className="rd-go">View School Packages <span className="rd-ar">→</span></span></div>
+              <div className="rd-cb"><h3>Graduations &amp; Formals</h3><p>Grade 6, Year 10 &amp; Year 12 celebrations with a friendly attendant and age-appropriate fun.</p>{/* TODO(Darshan): restore "WWCC-cleared attendants" once Working with Children Checks are confirmed (SEO brief, Dec 2026). */}<span className="rd-go">View School Packages <span className="rd-ar">→</span></span></div>
             </article>
           </div>
         </div>
@@ -399,7 +399,7 @@ const HomePage = () => {
           <div className="rd-faq rd-reveal">
             <details open>
               <summary>Are your attendants suitable for school events?</summary>
-              <p className="rd-a">Yes. All our attendants have a valid Working with Children Check (WWCC) and are experienced in creating a fun, safe, and age-appropriate environment for students at graduations and formals.</p>
+              <p className="rd-a">Yes. Our attendants are experienced in creating a fun, safe, and age-appropriate environment for students at graduations and formals.</p>{/* TODO(Darshan): add back "All our attendants have a valid Working with Children Check (WWCC)" once confirmed. */}
             </details>
             <details>
               <summary>Can you provide themed props for our event?</summary>
@@ -453,7 +453,7 @@ const HomePage = () => {
             <div className="rd-glow" aria-hidden="true" />
             <h2>Ready to Lock in the Fun for Your Event?</h2>
             <p>Don't leave your party entertainment to the last minute. Secure The Shan Booth today — no obligation, no hidden fees.</p>
-            <button onClick={() => window.location.assign(QUICK_QUOTE_URL)} className="rd-btn rd-btn-p" type="button">Secure Your 2026 Date →</button>
+            <button onClick={() => window.location.assign(QUICK_QUOTE_URL)} className="rd-btn rd-btn-p" type="button">Check 2027 Dates →</button>
           </div>
         </div>
       </section>

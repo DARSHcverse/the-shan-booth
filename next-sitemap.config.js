@@ -41,6 +41,8 @@ module.exports = {
       "/graduation",
       "/christmas",
       "/birthday",
+      "/weddings",
+      "/photoboothhiremelbourne",
       "/quickquote",
       // Jan to Jun 2027 event pages (SEO build brief, Dec 2026)
       "/lunar-new-year-photo-booth-hire-melbourne",

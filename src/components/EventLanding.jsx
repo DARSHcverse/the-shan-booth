@@ -3,17 +3,18 @@ import Head from "next/head";
 import Image from "next/image";
 import Link from "next/link";
 import { QUICK_QUOTE_URL } from "../lib/siteLinks";
+import { BOOTH_PRICES } from "../../api/_boothPrices";
 import { serviceSchema, faqSchema, breadcrumbSchema, JsonLd } from "../lib/serviceSchema";
 
 const SITE_URL = "https://www.photoboothwithshan.com.au";
 
-// Open & Enclosed booth prices and inclusions, as listed on /packages.
+// Open & Enclosed booth prices (from api/_boothPrices.js) and inclusions, as listed on /packages.
 // The glam booth is priced separately ($490 to $860), so pages say which booth these prices are for.
 export const PACKAGES = {
-  2: { price: 400, text: "Unlimited photos and prints, props, a custom strip design and an attendant." },
-  3: { price: 560, text: "Everything in 2 hours, plus extra prints and an online gallery." },
-  4: { price: 700, text: "Adds a printed guest book and a free USB of every photo." },
-  5: { price: 800, text: "The 4-hour inclusions with an extra hour on the night." },
+  2: { price: BOOTH_PRICES["Open Booth"]["2 Hours"], text: "Unlimited photos and prints, props, a custom strip design and an attendant." },
+  3: { price: BOOTH_PRICES["Open Booth"]["3 Hours"], text: "Everything in 2 hours, plus extra prints and an online gallery." },
+  4: { price: BOOTH_PRICES["Open Booth"]["4 Hours"], text: "Adds a printed guest book and a free USB of every photo." },
+  5: { price: BOOTH_PRICES["Open Booth"]["5 Hours"], text: "The 4-hour inclusions with an extra hour on the night." },
 };
 
 /**

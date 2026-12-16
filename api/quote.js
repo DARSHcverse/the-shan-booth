@@ -1,4 +1,5 @@
 import { Resend } from "resend";
+import { priceFor } from "./_boothPrices.js";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
@@ -18,7 +19,11 @@ const FIELDS = [
   ["Email", (d) => d.email],
   ["Booth", (d) => d.boothType],
   ["Hours", (d) => d.packageDuration],
-  ["Estimated price", (d) => (d.price ? `$${d.price}` : "")],
+  // Worked out here from booth + hours (same list as booking), not taken from the browser.
+  ["Estimated price", (d) => {
+    const price = priceFor(d.boothType, d.packageDuration);
+    return price ? `$${price}` : "";
+  }],
   ["Event date", (d) => d.eventDate],
   ["Location", (d) => d.eventLocation],
   ["Source", (d) => d.source],

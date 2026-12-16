@@ -5,13 +5,17 @@ import { useRedesignReveal } from "../lib/useRedesign";
 import { serviceSchema, JsonLd } from "../lib/serviceSchema";
 import { track } from "../lib/track";
 import Link from "next/link";
+import { BOOTH_PRICES } from "../../api/_boothPrices";
 
-// Keep in sync with Bookingpage.jsx / PackagesPage.jsx
+// Prices come from api/_boothPrices.js, the same list the booking page and the server use.
 const BOOTHS = [
-  { name: "Open Booth", note: "Great for big groups", prices: { 2: 400, 3: 560, 4: 700, 5: 800 } },
-  { name: "Glam Booth", note: "Soft-glow, magazine look", prices: { 2: 490, 3: 590, 4: 750, 5: 860 } },
-  { name: "Enclosed Booth", note: "Private & classic", prices: { 2: 400, 3: 560, 4: 700, 5: 800 } },
-];
+  { name: "Open Booth", note: "Great for big groups" },
+  { name: "Glam Booth", note: "Soft-glow, magazine look" },
+  { name: "Enclosed Booth", note: "Private & classic" },
+].map((b) => ({
+  ...b,
+  prices: Object.fromEntries([2, 3, 4, 5].map((h) => [h, BOOTH_PRICES[b.name][`${h} Hours`]])),
+}));
 const HOURS = [2, 3, 4, 5];
 
 const QuickQuote = () => {

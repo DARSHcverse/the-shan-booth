@@ -3,6 +3,8 @@ import Head from "next/head";
 import { QUICK_QUOTE_URL } from "../lib/siteLinks";
 import { useRedesignReveal } from "../lib/useRedesign";
 import Link from "next/link";
+// Standard packages = open and enclosed booths (same prices). Prices live in api/_boothPrices.js.
+import { BOOTH_PRICES } from "../../api/_boothPrices";
 
 const PackagesPage = () => {
   const [activeType, setActiveType] = useState('standard');
@@ -11,7 +13,7 @@ const PackagesPage = () => {
   const standardPackages = [
     {
       id: 'standard-1',
-      price: '$400',
+      price: `$${BOOTH_PRICES["Open Booth"]["2 Hours"]}`,
       duration: '2 HOURS',
       features: [
         'Unlimited Photos',
@@ -26,7 +28,7 @@ const PackagesPage = () => {
     },
     {
       id: 'standard-2',
-      price: '$560',
+      price: `$${BOOTH_PRICES["Open Booth"]["3 Hours"]}`,
       duration: '3 HOURS',
       featured: true,
       features: [
@@ -44,7 +46,7 @@ const PackagesPage = () => {
     },
     {
       id: 'standard-3',
-      price: '$700',
+      price: `$${BOOTH_PRICES["Open Booth"]["4 Hours"]}`,
       duration: '4 HOURS',
       features: [
         'Unlimited Photos',
@@ -62,7 +64,7 @@ const PackagesPage = () => {
     },
     {
       id: 'standard-4',
-      price: '$800',
+      price: `$${BOOTH_PRICES["Open Booth"]["5 Hours"]}`,
       duration: '5 HOURS',
       features: [
         'Unlimited Photos',
@@ -83,7 +85,7 @@ const PackagesPage = () => {
   const glamPackages = [
     {
       id: 'glam-1',
-      price: '$490',
+      price: `$${BOOTH_PRICES["Glam Booth"]["2 Hours"]}`,
       duration: '2 HOURS',
       features: [
         'Unlimited Photos',
@@ -97,7 +99,7 @@ const PackagesPage = () => {
     },
     {
       id: 'glam-2',
-      price: '$590',
+      price: `$${BOOTH_PRICES["Glam Booth"]["3 Hours"]}`,
       duration: '3 HOURS',
       featured: true,
       features: [
@@ -112,7 +114,7 @@ const PackagesPage = () => {
     },
     {
       id: 'glam-3',
-      price: '$750',
+      price: `$${BOOTH_PRICES["Glam Booth"]["4 Hours"]}`,
       duration: '4 HOURS',
       features: [
         'Unlimited Photos',
@@ -128,7 +130,7 @@ const PackagesPage = () => {
     },
     {
       id: 'glam-4',
-      price: '$860',
+      price: `$${BOOTH_PRICES["Glam Booth"]["5 Hours"]}`,
       duration: '5 HOURS',
       features: [
         'Unlimited Photos',

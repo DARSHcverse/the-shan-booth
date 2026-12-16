@@ -237,7 +237,7 @@ const HomePage = () => {
           </div>
           <div className="rd-hero-shots">
             <div className="rd-shot">
-              <Image src={heroShot1} alt="Guests enjoying a photo booth at a Melbourne celebration" width={210} height={280} priority />
+              <Image src={heroShot1} alt="Guests enjoying a photo booth at a Melbourne celebration" width={210} height={280} />{/* hidden on mobile, so not preloaded */}
             </div>
             <div className="rd-shot">
               <Image src={heroShot2} alt="Couple posing at a wedding photo booth" width={210} height={280} priority />
@@ -269,19 +269,19 @@ const HomePage = () => {
           </div>
           <div className="rd-grid4">
             <Link href="/open-booth" className="rd-card rd-reveal">
-              <div className="rd-pic"><img loading="lazy" decoding="async" src={boothOpen} alt="Open photo booth for group shots" /><span className="rd-badge">Popular</span></div>
+              <div className="rd-pic"><Image src={boothOpen} alt="Open photo booth for group shots" fill sizes="(max-width: 520px) 100vw, (max-width: 820px) 50vw, 320px" /><span className="rd-badge">Popular</span></div>
               <div className="rd-cb"><h3>Open Booth</h3><p>Big backdrops, big group shots. The all-rounder.</p><span className="rd-go">Explore <span className="rd-ar">→</span></span></div>
             </Link>
             <Link href="/glam-booth" className="rd-card rd-reveal">
-              <div className="rd-pic"><img loading="lazy" decoding="async" src={boothGlam} alt="Glam black and white photo booth" /><span className="rd-badge">Premium</span></div>
+              <div className="rd-pic"><Image src={boothGlam} alt="Glam black and white photo booth" fill sizes="(max-width: 520px) 100vw, (max-width: 820px) 50vw, 320px" /><span className="rd-badge">Premium</span></div>
               <div className="rd-cb"><h3>Glam Booth</h3><p>Black-and-white, red-carpet glam filter.</p><span className="rd-go">Explore <span className="rd-ar">→</span></span></div>
             </Link>
             <Link href="/enclosed-booth" className="rd-card rd-reveal">
-              <div className="rd-pic"><img loading="lazy" decoding="async" src={boothEnclosed} alt="Enclosed photo booth" /><span className="rd-badge">Classic</span></div>
+              <div className="rd-pic"><Image src={boothEnclosed} alt="Enclosed photo booth" fill sizes="(max-width: 520px) 100vw, (max-width: 820px) 50vw, 320px" /><span className="rd-badge">Classic</span></div>
               <div className="rd-cb"><h3>Enclosed Booth</h3><p>Private, classic &amp; a little cheeky.</p><span className="rd-go">Explore <span className="rd-ar">→</span></span></div>
             </Link>
             <Link href="/photobooths" className="rd-card rd-reveal">
-              <div className="rd-pic"><img loading="lazy" decoding="async" src={booth360} alt="360 spinner video booth" /><span className="rd-badge">Viral</span></div>
+              <div className="rd-pic"><Image src={booth360} alt="360 spinner video booth" fill sizes="(max-width: 520px) 100vw, (max-width: 820px) 50vw, 320px" /><span className="rd-badge">Viral</span></div>
               <div className="rd-cb"><h3>360 Spinner</h3><p>Slow-motion video made for socials.</p><span className="rd-go">Explore <span className="rd-ar">→</span></span></div>
             </Link>
           </div>
@@ -423,7 +423,7 @@ const HomePage = () => {
           </p>
           <p>
             Our photo booth hire Melbourne service extends throughout the greater Melbourne area, including Tarneit, Geelong, Point Cook, and surrounding suburbs. From intimate gatherings to large-scale corporate functions, our professional team ensures seamless setup and operation throughout your entire event.
-            Looking specifically for <a href="/photoboothhiregeelong"><strong>photo booth hire Geelong</strong></a>? View our Geelong landing page for local service details.
+            Looking specifically for <Link href="/photoboothhiregeelong"><strong>photo booth hire Geelong</strong></Link>? View our Geelong landing page for local service details.
           </p>
           <ul>
             <li>Equipped with <strong>Canon R100 mirrorless cameras</strong> for the highest photo quality</li>

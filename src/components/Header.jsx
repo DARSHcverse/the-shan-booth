@@ -161,7 +161,7 @@ const Header = () => {
         <Link
           href="/"
           className="logo-link"
-          aria-label="Go to homepage"
+          aria-label="The Shan Booth homepage"
         >
           <img src={logo} alt="The Shan Booth Logo" className="logo-img" width="160" height="160" fetchPriority="high" />
           <span className="logo-text">THE SHAN BOOTH</span>

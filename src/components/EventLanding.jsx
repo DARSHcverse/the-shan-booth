@@ -108,6 +108,7 @@ export default function EventLanding({ page }) {
               height={img.height}
               sizes="(max-width: 700px) 100vw, 460px"
               priority={i === 0}
+              fetchPriority={i === 0 ? "high" : undefined}
               style={{ height: "auto" }}
             />
           ))}

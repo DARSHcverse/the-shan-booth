@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { useRouter } from 'next/router';
 import Head from "next/head";
+import Link from "next/link";
 import Image from "next/image";
 import { useConsent } from "./ConsentProvider";
 import { QUICK_QUOTE_URL } from "../lib/siteLinks";
@@ -17,7 +17,6 @@ const booth360 = '/images/boothimg7.webp';
 const qualityImg = '/images/photobooth.webp';
 
 const HomePage = () => {
-  const router = useRouter();
   const { consent, openDialog } = useConsent();
   const reviewsSectionRef = useRef(null);
   const [shouldLoadReviews, setShouldLoadReviews] = useState(false);
@@ -234,7 +233,7 @@ const HomePage = () => {
           </p>
           <div className="rd-acts">
             <button onClick={() => window.location.assign(QUICK_QUOTE_URL)} className="rd-btn rd-btn-p" type="button">Get a quick quote →</button>
-            <button onClick={() => router.push('/packages')} className="rd-btn rd-btn-s" type="button">View packages</button>
+            <Link href="/packages" className="rd-btn rd-btn-s">View packages</Link>
           </div>
           <div className="rd-hero-shots">
             <div className="rd-shot">
@@ -269,26 +268,22 @@ const HomePage = () => {
             <p>Every booth includes unlimited prints, curated props and a real attendant. Pick the vibe.</p>
           </div>
           <div className="rd-grid4">
-            <article className="rd-card rd-reveal" onClick={() => router.push('/open-booth')} role="link" tabIndex={0}
-              onKeyDown={(e) => e.key === 'Enter' && router.push('/open-booth')} style={{ cursor: 'pointer' }}>
+            <Link href="/open-booth" className="rd-card rd-reveal">
               <div className="rd-pic"><img loading="lazy" decoding="async" src={boothOpen} alt="Open photo booth for group shots" /><span className="rd-badge">Popular</span></div>
               <div className="rd-cb"><h3>Open Booth</h3><p>Big backdrops, big group shots. The all-rounder.</p><span className="rd-go">Explore <span className="rd-ar">→</span></span></div>
-            </article>
-            <article className="rd-card rd-reveal" onClick={() => router.push('/glam-booth')} role="link" tabIndex={0}
-              onKeyDown={(e) => e.key === 'Enter' && router.push('/glam-booth')} style={{ cursor: 'pointer' }}>
+            </Link>
+            <Link href="/glam-booth" className="rd-card rd-reveal">
               <div className="rd-pic"><img loading="lazy" decoding="async" src={boothGlam} alt="Glam black and white photo booth" /><span className="rd-badge">Premium</span></div>
               <div className="rd-cb"><h3>Glam Booth</h3><p>Black-and-white, red-carpet glam filter.</p><span className="rd-go">Explore <span className="rd-ar">→</span></span></div>
-            </article>
-            <article className="rd-card rd-reveal" onClick={() => router.push('/enclosed-booth')} role="link" tabIndex={0}
-              onKeyDown={(e) => e.key === 'Enter' && router.push('/enclosed-booth')} style={{ cursor: 'pointer' }}>
+            </Link>
+            <Link href="/enclosed-booth" className="rd-card rd-reveal">
               <div className="rd-pic"><img loading="lazy" decoding="async" src={boothEnclosed} alt="Enclosed photo booth" /><span className="rd-badge">Classic</span></div>
               <div className="rd-cb"><h3>Enclosed Booth</h3><p>Private, classic &amp; a little cheeky.</p><span className="rd-go">Explore <span className="rd-ar">→</span></span></div>
-            </article>
-            <article className="rd-card rd-reveal" onClick={() => router.push('/photobooths')} role="link" tabIndex={0}
-              onKeyDown={(e) => e.key === 'Enter' && router.push('/photobooths')} style={{ cursor: 'pointer' }}>
+            </Link>
+            <Link href="/photobooths" className="rd-card rd-reveal">
               <div className="rd-pic"><img loading="lazy" decoding="async" src={booth360} alt="360 spinner video booth" /><span className="rd-badge">Viral</span></div>
               <div className="rd-cb"><h3>360 Spinner</h3><p>Slow-motion video made for socials.</p><span className="rd-go">Explore <span className="rd-ar">→</span></span></div>
-            </article>
+            </Link>
           </div>
         </div>
       </section>
@@ -338,22 +333,18 @@ const HomePage = () => {
             </p>
           </div>
           <div className="rd-grid4">
-            <article className="rd-card rd-reveal" onClick={() => router.push('/weddings')} role="link" tabIndex={0}
-              onKeyDown={(e) => e.key === 'Enter' && router.push('/weddings')} style={{ cursor: 'pointer' }}>
+            <Link href="/weddings" className="rd-card rd-reveal">
               <div className="rd-cb"><h3>Wedding Photo Booths</h3><p>Elegant, fun and unforgettable. Perfect backdrops, glam filters and keepsake prints for your big day.</p><span className="rd-go">Explore Wedding Packages <span className="rd-ar">→</span></span></div>
-            </article>
-            <article className="rd-card rd-reveal" onClick={() => router.push('/birthday')} role="link" tabIndex={0}
-              onKeyDown={(e) => e.key === 'Enter' && router.push('/birthday')} style={{ cursor: 'pointer' }}>
+            </Link>
+            <Link href="/birthday" className="rd-card rd-reveal">
               <div className="rd-cb"><h3>Birthday &amp; Milestone Parties</h3><p>From 18ths and 21sts to milestone birthdays, keep the party energy high with props, prints and instant sharing.</p><span className="rd-go">See Birthday Booths <span className="rd-ar">→</span></span></div>
-            </article>
-            <article className="rd-card rd-reveal" onClick={() => router.push('/corporate-events')} role="link" tabIndex={0}
-              onKeyDown={(e) => e.key === 'Enter' && router.push('/corporate-events')} style={{ cursor: 'pointer' }}>
+            </Link>
+            <Link href="/corporate-events" className="rd-card rd-reveal">
               <div className="rd-cb"><h3>Corporate Events</h3><p>Branded templates, brand activations and team celebrations for staff and clients across Melbourne.</p><span className="rd-go">Corporate Event Options <span className="rd-ar">→</span></span></div>
-            </article>
-            <article className="rd-card rd-reveal" onClick={() => router.push('/graduation')} role="link" tabIndex={0}
-              onKeyDown={(e) => e.key === 'Enter' && router.push('/graduation')} style={{ cursor: 'pointer' }}>
+            </Link>
+            <Link href="/graduation" className="rd-card rd-reveal">
               <div className="rd-cb"><h3>Graduations &amp; Formals</h3><p>Grade 6, Year 10 &amp; Year 12 celebrations with a friendly attendant and age-appropriate fun.</p>{/* TODO(Darshan): restore "WWCC-cleared attendants" once Working with Children Checks are confirmed (SEO brief, Dec 2026). */}<span className="rd-go">View School Packages <span className="rd-ar">→</span></span></div>
-            </article>
+            </Link>
           </div>
         </div>
       </section>

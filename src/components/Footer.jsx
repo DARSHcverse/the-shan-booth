@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { useConsent } from "./ConsentProvider";
 import { track } from "../lib/track";
+import { EVENT_GROUPS } from "../lib/eventPages";
 const fb = '/images/icon-facebook.webp';
 const ig = '/images/icon-instagram.webp';
 const tw = '/images/icon-twitter.webp';
@@ -176,6 +177,27 @@ const Footer = () => {
           )}
         </div>
       </div>
+
+      {/* --- Event and area pages: crawlable links to every landing page --- */}
+      <nav className="container footer-events" aria-label="Event photo booths">
+        <h3 className="footer-heading">Event photo booths</h3>
+        <div className="footer-events-cols">
+          {EVENT_GROUPS.map((group) => (
+            <div key={group.heading}>
+              <h4 className="footer-events-group">{group.heading}</h4>
+              <ul>
+                {group.pages.map((p) => (
+                  <li key={p.href}>
+                    <Link href={p.href} className="footer-link">
+                      {p.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </nav>
 
       {/* --- Copyright --- */}
       <div className="copyright-text">

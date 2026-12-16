@@ -105,7 +105,7 @@ const PAGE = {
   related: [
     { href: "/21st-birthday-photo-booth-hire-melbourne", label: "21st birthday photo booth hire" },
     { href: "/birthday", label: "Birthday party photo booths for every age" },
-    { href: "/packages", label: "All photo booth packages" },
+    { href: "/school-formal-photo-booth-hire-melbourne", label: "School formal photo booth hire" },
   ],
 };
 

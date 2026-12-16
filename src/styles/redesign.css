@@ -1180,3 +1180,36 @@ main.rd-landing,
 }
 .rd-landing.event-landing .feature-list li::before { position: absolute; left: 0; top: 0; }
 .rd-landing.event-landing .areas-list li::before { position: absolute; left: .25em; top: 0; }
+
+/* ---- Part D: footer "Event photo booths" link column ---- */
+.footer .container.footer-events { display: block; margin-top: 2.5rem; }
+.footer-events .footer-events-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.25rem 2rem;
+}
+.footer-events .footer-events-group {
+  font-size: .8rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+  margin: 0 0 .5rem; opacity: .75;
+}
+.footer-events ul { list-style: none; margin: 0; padding: 0; }
+.footer-events li { margin: 0 0 .4rem; font-size: .92rem; line-height: 1.4; }
+.footer-events .footer-link { text-decoration: none; }
+.footer-events .footer-link:hover,
+.footer-events .footer-link:focus-visible { text-decoration: underline; }
+
+/* ---- Part D: /events "Find your event" grid + link cards ---- */
+.rd-landing a.event-type-card,
+.rd-landing a.event-link-card { color: inherit; text-decoration: none; }
+.rd-landing .events-group-heading { font-size: 1.15rem; margin: 28px 0 0; text-align: left; }
+.rd-landing .event-links-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin-top: 14px; }
+.rd-landing .event-link-card { padding: 18px 20px; gap: 6px; }
+.rd-landing .event-link-title { font-family: var(--rd-f-head); font-weight: 700; font-size: 1.05rem; color: var(--rd-text); }
+.rd-landing .event-link-text { color: var(--rd-muted); font-size: .92rem; line-height: 1.5; flex: 1; }
+.rd-landing .event-link-go { color: var(--rd-orange); font-weight: 600; font-size: .9rem; margin-top: 4px; }
+.rd-landing a.event-link-card:focus-visible,
+.rd-landing a.event-type-card:focus-visible { outline: 3px solid var(--rd-orange); outline-offset: 3px; }
+/* homepage cards are real links now (Part D) */
+a.rd-card { color: inherit; text-decoration: none; }
+a.rd-card:focus-visible { outline: 3px solid var(--rd-orange); outline-offset: 3px; }
+a.rd-btn { text-decoration: none; }

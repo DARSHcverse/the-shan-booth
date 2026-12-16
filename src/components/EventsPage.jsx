@@ -1,6 +1,7 @@
 import React from 'react';
 import Head from "next/head";
-import { useRouter } from 'next/router';
+import Link from "next/link";
+import { EVENT_GROUPS } from "../lib/eventPages";
 
 const eventsData = [
   {
@@ -61,21 +62,20 @@ const eventsData = [
 ];
 
 const EventsPage = () => {
-  const router = useRouter();
   return (
     <>
       <Head>
         <title>Event Photo Booth Hire Melbourne | The Shan Booth</title>
         <meta
           name="description"
-          content="Photo booth hire for weddings, birthdays, graduations, corporate events & uni open days in Melbourne. Custom templates, themed props & instant prints."
+          content="Photo booth hire in Melbourne for weddings, 21sts, deb balls, formals, Lunar New Year, Eid and corporate events. Find your event and see what we bring."
           key="description"
         />
         <link rel="canonical" href="https://www.photoboothwithshan.com.au/events"/>
 
       {/* Open Graph */}
       <meta property="og:title" content="Event Photobooth Hire in Melbourne | The Shan Booth"/>
-      <meta property="og:description" content="Hire photobooths for weddings, birthdays, corporate events, school graduations & university open days in Melbourne. Custom templates, themed props & instant prints."/>
+      <meta property="og:description" content="Photo booth hire in Melbourne for weddings, 21sts, deb balls, formals, Lunar New Year, Eid and corporate events. Find your event and see what we bring."/>
       <meta property="og:type" content="website"/>
       <meta property="og:url" content="https://www.photoboothwithshan.com.au/events"/>
       <meta property="og:image" content="https://www.photoboothwithshan.com.au/images/events.png"/>
@@ -83,7 +83,7 @@ const EventsPage = () => {
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image"/>
       <meta name="twitter:title" content="Event Photobooth Hire in Melbourne | The Shan Booth"/>
-      <meta name="twitter:description" content="Hire photobooths for weddings, birthdays, corporate events, school graduations & university open days in Melbourne."/>
+      <meta name="twitter:description" content="Photo booth hire in Melbourne for weddings, 21sts, deb balls, formals, Lunar New Year, Eid and corporate events. Find your event and see what we bring."/>
       <meta name="twitter:image" content="https://www.photoboothwithshan.com.au/images/glam.png"/>
 
       {/* JSON-LD Structured Data */}
@@ -137,13 +137,31 @@ const EventsPage = () => {
           <a href="/photoboothhiregeelong"> photo booth hire Geelong</a> page for local details.
         </p>
 
+        {/* Every event and area page, so each one is linked from /events */}
+        <h2 className="section-title" style={{ marginTop: '2.5rem' }}>Find your event</h2>
+        {EVENT_GROUPS.map((group) => (
+          <section key={group.heading} aria-labelledby={`events-${group.heading}`}>
+            <h3 id={`events-${group.heading}`} className="events-group-heading">{group.heading}</h3>
+            <div className="event-links-grid">
+              {group.pages.map((p) => (
+                <Link key={p.href} href={p.href} className="event-link-card">
+                  <span className="event-link-title">{p.label}</span>
+                  <span className="event-link-text">{p.blurb}</span>
+                  <span className="event-link-go" aria-hidden="true">Explore →</span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        ))}
+
+        <h2 className="section-title" style={{ marginTop: '2.5rem' }}>What we bring to every event</h2>
         {/* NEW Modern Cards */}
         <div className="event-type-grid">
           {eventsData.map((event, index) => (
-            <article
+            <Link
               key={index}
+              href={`/${event.id}`}
               className="event-type-card"
-              onClick={() => router.push(`/${event.id}`)}
             >
               <div className="event-type-body">
                 <h2 className="event-type-title">{event.title}</h2>
@@ -155,7 +173,7 @@ const EventsPage = () => {
                   ))}
                 </ul>
               </div>
-            </article>
+            </Link>
           ))}
         </div>
       </div>

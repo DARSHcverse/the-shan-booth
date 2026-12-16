@@ -86,7 +86,7 @@ const PAGE = {
   related: [
     { href: "/corporate-events", label: "Corporate event photo booth hire" },
     { href: "/valentines-day-photo-booth-hire-melbourne", label: "Valentine's Day photo booth hire" },
-    { href: "/packages", label: "All photo booth packages" },
+    { href: "/cultural-celebration-photo-booth-hire-melbourne", label: "Cultural celebration photo booths" },
   ],
 };
 

@@ -217,8 +217,9 @@ const CorporateEventsLanding = () => {
             bilingual strips and props for the occasion brings everyone together, and the photos are great for your
             internal channels. Lunar New Year 2027 begins on Saturday 6 February, so team lunches and functions fall in
             the first two weeks of February. See our{" "}
-            <a href="/lunar-new-year-photo-booth-hire-melbourne">Lunar New Year photo booth hire</a> page for
-            details.
+            <a href="/lunar-new-year-photo-booth-hire-melbourne">Lunar New Year photo booth hire</a> page, or our{" "}
+            <a href="/cultural-celebration-photo-booth-hire-melbourne">cultural celebration photo booths</a> for Diwali,
+            Eid and Holi.
           </p>
         </div>
 

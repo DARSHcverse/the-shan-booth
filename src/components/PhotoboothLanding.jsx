@@ -111,7 +111,8 @@ const PhotoboothLanding = () => {
           <p>
             We are based in Tarneit and set up across greater Melbourne every week, from backyards in the west to
             function rooms in the CBD, the eastern suburbs, bayside and the Mornington Peninsula. Delivery, setup and
-            pack-down are free within 40 km, and travel beyond that is quoted upfront. Find your area below, or see our{" "}
+            pack-down are free within 40 km, and travel beyond that is quoted upfront. Find your area below, see our{" "}
+            <a href="/photo-booth-hire-werribee">Werribee, Tarneit and Point Cook</a> page for the west, or our{" "}
             <a href="/photoboothhiregeelong">Geelong photo booth hire</a> page if you are celebrating down the coast.
           </p>
           <br />
@@ -140,8 +141,8 @@ const PhotoboothLanding = () => {
           <h2>📍 Melbourne Suburbs We Cover</h2>
           <ul className="areas-list">
             <li>Melbourne CBD & Suburbs</li>
-            <li>Tarneit & Point Cook</li>
-            <li>Werribee & Hoppers Crossing</li>
+            <li><a href="/photo-booth-hire-werribee">Tarneit & Point Cook</a></li>
+            <li><a href="/photo-booth-hire-werribee">Werribee & Hoppers Crossing</a></li>
             <li><a href="/photoboothhiregeelong">Geelong & Grovedale</a></li>
             <li>Footscray & Sunshine</li>
             <li>St Kilda & South Yarra</li>

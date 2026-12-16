@@ -117,6 +117,7 @@ const PAGE = {
   ],
   related: [
     { href: "/engagement-party-photo-booth-hire-melbourne", label: "Engagement party photo booth hire" },
+    { href: "/cultural-celebration-photo-booth-hire-melbourne", label: "Mehndi, sangeet and cultural celebration photo booths" },
     { href: "/backdrop", label: "Wedding backdrops, including our flower wall" },
     { href: "/packages", label: "All photo booth packages" },
   ],

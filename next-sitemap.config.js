@@ -50,6 +50,13 @@ module.exports = {
       "/engagement-party-photo-booth-hire-melbourne",
       "/18th-birthday-photo-booth-hire-melbourne",
       "/21st-birthday-photo-booth-hire-melbourne",
+      "/eid-photo-booth-hire-melbourne",
+      "/cultural-celebration-photo-booth-hire-melbourne",
+      "/photo-booth-hire-werribee",
+      "/debutante-ball-photo-booth-hire-melbourne",
+      "/school-formal-photo-booth-hire-melbourne",
+      "/club-presentation-night-photo-booth-hire-melbourne",
+      "/baby-shower-photo-booth-hire-melbourne",
     ]);
 
     if (keyPages.has(path)) {

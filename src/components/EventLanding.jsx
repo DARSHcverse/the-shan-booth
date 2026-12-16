@@ -36,11 +36,13 @@ export const PACKAGES = {
  * @param {string} page.faqHeading
  * @param {{href:string, label:string}[]} page.related
  * @param {string} page.ctaLabel
+ * @param {{name:string, path:string}} [page.parent]  breadcrumb parent; defaults to Events
  */
 export default function EventLanding({ page }) {
   const url = `${SITE_URL}${page.path}`;
   const ogImage = `${SITE_URL}${page.images[0].src}`;
   const prices = page.packages.hours.map((h) => PACKAGES[h].price);
+  const parent = page.parent || { name: "Events", path: "/events" };
 
   return (
     <>
@@ -75,7 +77,7 @@ export default function EventLanding({ page }) {
         <JsonLd
           data={breadcrumbSchema([
             { name: "Home", path: "/" },
-            { name: "Events", path: "/events" },
+            parent,
             { name: page.crumb, path: page.path },
           ])}
         />
@@ -83,7 +85,7 @@ export default function EventLanding({ page }) {
 
       <div className="rd rd-landing season-landing event-landing">
         <nav aria-label="Breadcrumb" className="event-crumbs">
-          <Link href="/">Home</Link> <span aria-hidden="true">›</span> <Link href="/events">Events</Link>{" "}
+          <Link href="/">Home</Link> <span aria-hidden="true">›</span> <Link href={parent.path}>{parent.name}</Link>{" "}
           <span aria-hidden="true">›</span> <span aria-current="page">{page.crumb}</span>
         </nav>
 

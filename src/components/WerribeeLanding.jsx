@@ -10,6 +10,7 @@ const PAGE = {
   h1: "Photo Booth Hire in Werribee, Tarneit & Point Cook",
   crumb: "Werribee, Tarneit & Point Cook",
   serviceType: "Photo Booth Hire",
+  areas: ["Werribee", "Tarneit", "Point Cook", "Hoppers Crossing", "Truganina", "Williams Landing", "Wyndham Vale"],
   ctaLabel: "Get a local quote",
   intro: (
     <>

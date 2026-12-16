@@ -3,6 +3,19 @@ import Head from "next/head";
 import Link from "next/link";
 import { EVENT_GROUPS } from "../lib/eventPages";
 
+const SITE_URL = "https://www.photoboothwithshan.com.au";
+const eventListSchema = {
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  name: "Event photo booth hire in Melbourne",
+  itemListElement: EVENT_GROUPS.flatMap((g) => g.pages).map((p, i) => ({
+    "@type": "ListItem",
+    position: i + 1,
+    name: p.label,
+    url: `${SITE_URL}${p.href}`,
+  })),
+};
+
 const eventsData = [
   {
     id: 'weddings',
@@ -108,12 +121,13 @@ const EventsPage = () => {
           }
         ` }}
       />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(eventListSchema) }} />
     </Head>
     
 
     <main className="rd rd-landing main-content section-padding">
       <div className="container">
-        <h1 className="page-heading">PHOTOBOOTH HIRE <br /> EVENTS WE COVER</h1>
+        <h1 className="page-heading">PHOTO BOOTH HIRE <br /> EVENTS WE COVER</h1>
 
         <p className="events-intro">
           We are passionate about bringing joy and unforgettable memories to a wide variety of events.

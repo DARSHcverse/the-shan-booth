@@ -36,6 +36,7 @@ export const PACKAGES = {
  * @param {string} page.faqHeading
  * @param {{href:string, label:string}[]} page.related
  * @param {string} page.ctaLabel
+ * @param {string[]} [page.areas]  schema areaServed; defaults to Melbourne, Geelong, Tarneit
  * @param {{name:string, path:string}} [page.parent]  breadcrumb parent; defaults to Events
  */
 export default function EventLanding({ page }) {
@@ -71,6 +72,7 @@ export default function EventLanding({ page }) {
             image: page.images[0].src,
             lowPrice: Math.min(...prices),
             highPrice: Math.max(...prices),
+            ...(page.areas ? { areas: page.areas } : {}),
           })}
         />
         <JsonLd data={faqSchema(page.faqs)} />

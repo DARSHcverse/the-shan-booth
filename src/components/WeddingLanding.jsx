@@ -13,7 +13,7 @@ const PAGE = {
   intro: (
     <>
       Your guests will talk about the speeches, the food and the dance floor. The photo booth is where they make the
-      memories they take home. The Shan Booth brings a professional booth, a friendly attendant and unlimited prints
+      memories they take home. The Shan Booth brings a professional wedding photo booth, a friendly attendant and unlimited prints
       to weddings across Melbourne, Geelong and the Surf Coast.
     </>
   ),

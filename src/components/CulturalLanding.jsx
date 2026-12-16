@@ -13,7 +13,7 @@ const PAGE = {
   intro: (
     <>
       Melbourne celebrates all year. We bring a photo booth to Lunar New Year dinners, Eid gatherings, Holi parties,
-      Diwali nights, mehndi and sangeet evenings, and family celebrations of every kind.
+      Diwali nights, mehndi and sangeet evenings, and cultural and family celebrations of every kind.
     </>
   ),
   images: [

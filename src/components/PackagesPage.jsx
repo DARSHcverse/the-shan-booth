@@ -11,7 +11,7 @@ const PackagesPage = () => {
   const standardPackages = [
     {
       id: 'standard-1',
-      price: '$390',
+      price: '$400',
       duration: '2 HOURS',
       features: [
         'Unlimited Photos',
@@ -26,7 +26,7 @@ const PackagesPage = () => {
     },
     {
       id: 'standard-2',
-      price: '$550',
+      price: '$560',
       duration: '3 HOURS',
       featured: true,
       features: [
@@ -163,10 +163,10 @@ const PackagesPage = () => {
   return (
     <main className="rd">
       <Head>
-        <title>Photo Booth Hire Packages Melbourne | From $390</title>
+        <title>Photo Booth Hire Packages Melbourne | From $400</title>
         <meta
           name="description"
-          content="Affordable photo booth hire packages in Melbourne from $390. Standard or Glam booths with unlimited prints, props & guest books for weddings & parties."
+          content="Affordable photo booth hire packages in Melbourne from $400. Standard or Glam booths with unlimited prints, props & guest books for weddings & parties."
           key="description"
         />
         <link rel="canonical" href="https://www.photoboothwithshan.com.au/packages" />

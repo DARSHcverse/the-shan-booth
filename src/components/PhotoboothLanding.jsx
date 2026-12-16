@@ -36,7 +36,7 @@ const PhotoboothLanding = () => {
 
         <meta
           name="description"
-          content="Photo booth hire across Melbourne suburbs, from Tarneit and Werribee to St Kilda, Box Hill and Frankston. Weddings, birthdays and corporate events. From $390."
+          content="Photo booth hire across Melbourne suburbs, from Tarneit and Werribee to St Kilda, Box Hill and Frankston. Weddings, birthdays and corporate events. From $400."
           key="description"
         />
 
@@ -51,7 +51,7 @@ const PhotoboothLanding = () => {
         <meta property="og:title" content="Photo Booth Hire Across Melbourne Suburbs | The Shan Booth" />
         <meta
           property="og:description"
-          content="Photo booth hire across Melbourne suburbs, from Tarneit and Werribee to St Kilda, Box Hill and Frankston. Weddings, birthdays and corporate events. From $390."
+          content="Photo booth hire across Melbourne suburbs, from Tarneit and Werribee to St Kilda, Box Hill and Frankston. Weddings, birthdays and corporate events. From $400."
         />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://www.photoboothwithshan.com.au/photoboothhiremelbourne" />
@@ -62,7 +62,7 @@ const PhotoboothLanding = () => {
         <meta name="twitter:title" content="Photo Booth Hire Across Melbourne Suburbs | The Shan Booth" />
         <meta
           name="twitter:description"
-          content="Photo booth hire across Melbourne suburbs, from Tarneit and Werribee to St Kilda, Box Hill and Frankston. Weddings, birthdays and corporate events. From $390."
+          content="Photo booth hire across Melbourne suburbs, from Tarneit and Werribee to St Kilda, Box Hill and Frankston. Weddings, birthdays and corporate events. From $400."
         />
         <meta name="twitter:image" content="https://www.photoboothwithshan.com.au/images/boothimg4.webp" />
 

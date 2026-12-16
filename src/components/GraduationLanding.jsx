@@ -142,7 +142,7 @@ const GraduationLanding = () => {
           <p>
             Dates, booth ideas and tips for each level are in our{" "}
             <Link href="/blog/graduation-photo-booth-guide">2026 graduation photo booth guide</Link>.
-            Prices start at <strong>$390 for 2 hours</strong>, with delivery, setup, an attendant and unlimited prints included.
+            Prices start at <strong>$400 for 2 hours</strong>, with delivery, setup, an attendant and unlimited prints included.
             See your exact price with our <a href={QUICK_QUOTE_URL}>quick quote</a>.
           </p>
         </div>

@@ -175,7 +175,7 @@ const HomePage = () => {
         <title>Photo Booth Hire Melbourne | The Shan Booth</title>
         <meta
           name="description"
-          content="Photo booth hire in Melbourne for weddings, 21sts, formals, deb balls and corporate events. Open, glam and enclosed booths with unlimited prints. From $390."
+          content="Photo booth hire in Melbourne for weddings, 21sts, formals, deb balls and corporate events. Open, glam and enclosed booths with unlimited prints. From $400."
           key="description"
         />
         <meta
@@ -191,7 +191,7 @@ const HomePage = () => {
         <meta property="og:title" content="Photo Booth Hire Melbourne | Weddings, Graduations & Events" />
         <meta
           property="og:description"
-          content="Photo booth hire in Melbourne for weddings, 21sts, formals, deb balls and corporate events. Open, glam and enclosed booths with unlimited prints. From $390."
+          content="Photo booth hire in Melbourne for weddings, 21sts, formals, deb balls and corporate events. Open, glam and enclosed booths with unlimited prints. From $400."
         />
         <meta property="og:url" content="https://www.photoboothwithshan.com.au/" />
         <meta property="og:site_name" content="The Shan Booth" />
@@ -202,7 +202,7 @@ const HomePage = () => {
         <meta name="twitter:title" content="Photo Booth Hire Melbourne | Weddings, Graduations & Events" />
         <meta
           name="twitter:description"
-          content="Photo booth hire in Melbourne for weddings, 21sts, formals, deb balls and corporate events. Open, glam and enclosed booths with unlimited prints. From $390."
+          content="Photo booth hire in Melbourne for weddings, 21sts, formals, deb balls and corporate events. Open, glam and enclosed booths with unlimited prints. From $400."
         />
         <meta name="twitter:image" content="https://www.photoboothwithshan.com.au/images/photobooth.webp" />
         <meta name="twitter:creator" content="@TheShanBooth" />
@@ -353,7 +353,8 @@ const HomePage = () => {
       <section className="rd-sec">
         <div className="rd-wrap">
           <div className="rd-head rd-reveal"><span className="rd-eyebrow">Loved by hosts</span><h2>What Our Clients Are Saying</h2></div>
-          <div className="rd-quotes">
+          <div className="rd-quotes rd-quotes--4">
+            <div className="rd-q rd-reveal"><div className="rd-st">★★★★★</div><p>"Everyone had a wonderful time and all love the Photo Booth. Thank you so much for being part of our very first Christmas party for Bunnings Manor Lakes. I will definitely be in touch next year."</p><div className="rd-who">— Gaylea · Bunnings Manor Lakes Christmas Party</div></div>
             <div className="rd-q rd-reveal"><div className="rd-st">★★★★★</div><p>"It was absolutely fun everyone seemed to enjoyed it thanks for the amazing service you provided for the Sync Christmas Lunch 😊"</p><div className="rd-who">— Argi Lontos · Corporate Christmas Party</div></div>
             <div className="rd-q rd-reveal"><div className="rd-st">★★★★★</div><p>"The photo booth was the absolute highlight of our Grade 6 Graduation! The kids had a safe, amazing time, and parents loved the photos. Highly recommended!"</p><div className="rd-who">— Sarah J. · Tarneit Primary School</div></div>
             <div className="rd-q rd-reveal"><div className="rd-st">★★★★★</div><p>"The Shan Booth was the best part of our wedding! Our guests are still talking about how much fun they had. The photo quality is fantastic. 10/10 recommend!"</p><div className="rd-who">— Jessica &amp; Tom · Wedding</div></div>

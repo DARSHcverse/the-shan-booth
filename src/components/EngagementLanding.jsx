@@ -5,7 +5,7 @@ const PAGE = {
   path: "/engagement-party-photo-booth-hire-melbourne",
   title: "Engagement Party Photo Booth Hire Melbourne | The Shan Booth",
   description:
-    "Engagement party photo booths in Melbourne with custom strips, a guest book for messages and unlimited prints, at home or your venue. 3 hours from $550.",
+    "Engagement party photo booths in Melbourne with custom strips, a guest book for messages and unlimited prints, at home or your venue. 3 hours from $560.",
   h1: "Engagement Party Photo Booth Hire in Melbourne",
   crumb: "Engagement parties",
   serviceType: "Engagement Party Photo Booth Hire",

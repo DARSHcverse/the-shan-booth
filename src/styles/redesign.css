@@ -250,7 +250,8 @@
 .rd-q .rd-st { color: var(--rd-yellow); letter-spacing: 2px; margin-bottom: 12px; }
 .rd-q p { font-size: 1.02rem; margin: 0 0 14px; line-height: 1.5; }
 .rd-q .rd-who { font-size: .82rem; color: var(--rd-muted); font-weight: 500; }
-@media (max-width: 820px) { .rd-quotes { grid-template-columns: 1fr; } }
+.rd-quotes--4 { grid-template-columns: repeat(2, 1fr); }   /* four quotes: even 2 x 2 */
+@media (max-width: 820px) { .rd-quotes, .rd-quotes--4 { grid-template-columns: 1fr; } }
 
 /* FAQ */
 .rd-faq { max-width: 820px; margin-inline: auto; }

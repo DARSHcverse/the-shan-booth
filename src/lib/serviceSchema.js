@@ -37,7 +37,7 @@ export function serviceSchema({
   path,
   image,
   areas = ["Melbourne", "Geelong", "Tarneit"],
-  lowPrice = 390,
+  lowPrice = 400,
   highPrice,
 }) {
   return {

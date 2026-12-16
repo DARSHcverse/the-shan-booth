@@ -3,7 +3,7 @@ import Link from "next/link";
 
 const PAGE = {
   path: "/weddings",
-  title: "Wedding Photo Booth Hire Melbourne from $550 | The Shan Booth",
+  title: "Wedding Photo Booth Hire Melbourne from $560 | The Shan Booth",
   description:
     "Wedding photo booths across Melbourne, Geelong and the Surf Coast. Attendant, unlimited prints, online gallery and a printed guest book with 4-hour packages.",
   h1: "Wedding Photo Booth Hire in Melbourne",

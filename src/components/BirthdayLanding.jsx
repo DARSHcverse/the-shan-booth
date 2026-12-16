@@ -5,7 +5,7 @@ const PAGE = {
   path: "/birthday",
   title: "Birthday Photo Booth Hire Melbourne | The Shan Booth",
   description:
-    "Birthday photo booths for 18ths, 21sts, kids’ parties & milestones in Melbourne & Geelong. Unlimited prints, fun props & an attendant. From $390.",
+    "Birthday photo booths for 18ths, 21sts, kids’ parties & milestones in Melbourne & Geelong. Unlimited prints, fun props & an attendant. From $400.",
   h1: "Birthday Photo Booth Hire in Melbourne",
   crumb: "Birthdays",
   serviceType: "Birthday Party Photo Booth Hire",

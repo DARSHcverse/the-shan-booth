@@ -8,9 +8,9 @@ import Link from "next/link";
 
 // Keep in sync with Bookingpage.jsx / PackagesPage.jsx
 const BOOTHS = [
-  { name: "Open Booth", note: "Great for big groups", prices: { 2: 390, 3: 550, 4: 700, 5: 800 } },
+  { name: "Open Booth", note: "Great for big groups", prices: { 2: 400, 3: 560, 4: 700, 5: 800 } },
   { name: "Glam Booth", note: "Soft-glow, magazine look", prices: { 2: 490, 3: 590, 4: 750, 5: 860 } },
-  { name: "Enclosed Booth", note: "Private & classic", prices: { 2: 390, 3: 550, 4: 700, 5: 800 } },
+  { name: "Enclosed Booth", note: "Private & classic", prices: { 2: 400, 3: 560, 4: 700, 5: 800 } },
 ];
 const HOURS = [2, 3, 4, 5];
 
@@ -78,7 +78,7 @@ const QuickQuote = () => {
             description: "Instant photo booth hire pricing for Melbourne and Geelong: choose your booth and hours to see your price.",
             path: "/quickquote",
             image: "/images/photobooth.webp",
-            lowPrice: 390,
+            lowPrice: 400,
             highPrice: 860,
           })}
         />

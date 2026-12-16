@@ -116,7 +116,7 @@ const BookingPage = () => {
             description: "Book open, glam or enclosed photo booth hire in Melbourne with upfront pricing, delivery, setup, attendant and unlimited prints included.",
             path: "/booking",
             image: "/images/photobooth.webp",
-            lowPrice: 390,
+            lowPrice: 400,
             highPrice: 860,
           })}
         />

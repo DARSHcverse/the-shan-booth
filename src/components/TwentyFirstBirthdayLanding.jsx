@@ -5,7 +5,7 @@ const PAGE = {
   path: "/21st-birthday-photo-booth-hire-melbourne",
   title: "21st Birthday Photo Booth Hire Melbourne | The Shan Booth",
   description:
-    "Make the 21st one to remember. Melbourne photo booth hire with unlimited prints, custom strips, props, a guest book option and an attendant. From $390.",
+    "Make the 21st one to remember. Melbourne photo booth hire with unlimited prints, custom strips, props, a guest book option and an attendant. From $400.",
   h1: "21st Birthday Photo Booth Hire in Melbourne",
   crumb: "21st birthdays",
   serviceType: "21st Birthday Photo Booth Hire",

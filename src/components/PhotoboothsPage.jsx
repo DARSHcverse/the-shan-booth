@@ -47,7 +47,7 @@ const PhotoboothsPage = () => {
             description: "Compare open-air, glam and enclosed photo booths from The Shan Booth for weddings, birthdays and corporate events across Melbourne and Geelong.",
             path: "/photobooths",
             image: "/images/boothimg6.webp",
-            lowPrice: 390,
+            lowPrice: 400,
             highPrice: 860,
           })}
         />

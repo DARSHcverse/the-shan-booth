@@ -27,7 +27,7 @@ const OpenBoothPage = () => (
           description: "Open-air photo booth hire in Melbourne with a Canon R100 mirrorless camera, professional flash lighting, unlimited instant prints and an attendant. Ideal for weddings, birthdays and corporate events.",
           path: "/open-booth",
           image: "/images/boothimg6.webp",
-          lowPrice: 390,
+          lowPrice: 400,
           highPrice: 800,
         })}
       />

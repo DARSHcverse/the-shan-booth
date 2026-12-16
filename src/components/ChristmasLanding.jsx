@@ -13,7 +13,7 @@ const ChristmasLanding = () => {
         <title>Christmas Photo Booth Hire Melbourne | The Shan Booth</title>
         <meta
           name="description"
-          content="Festive photo booths for Christmas & end-of-year parties in Melbourne, Tarneit & Geelong. Unlimited prints, props & instant sharing. From $390."
+          content="Festive photo booths for Christmas & end-of-year parties in Melbourne, Tarneit & Geelong. Unlimited prints, props & instant sharing. From $400."
           key="description"
         />
         <meta
@@ -95,7 +95,7 @@ const ChristmasLanding = () => {
               "@type": "Offer",
               "url": "https://www.photoboothwithshan.com.au/booking",
               "priceCurrency": "AUD",
-              "price": "390",
+              "price": "400",
               "availability": "https://schema.org/InStock",
               "validFrom": "2026-09-01T00:00:00+10:00",
               "validThrough": "2027-01-15T00:00:00+11:00"
@@ -191,7 +191,7 @@ const ChristmasLanding = () => {
             Planning ideas: <Link href="/blog/top-10-props">top 10 Christmas photo booth props</Link>,{" "}
             <Link href="/blog/christmas-hire">why a booth works for Christmas parties</Link>, and our{" "}
             <Link href="/blog/photobooth-cost-australia">2026 photo booth price guide</Link>. Prices start at
-            <strong> $390 for 2 hours</strong>. Get your exact price with our <a href={QUICK_QUOTE_URL}>quick quote</a>.
+            <strong> $400 for 2 hours</strong>. Get your exact price with our <a href={QUICK_QUOTE_URL}>quick quote</a>.
           </p>
         </div>
 

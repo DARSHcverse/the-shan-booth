@@ -4,7 +4,7 @@ const PAGE = {
   path: "/18th-birthday-photo-booth-hire-melbourne",
   title: "18th Birthday Photo Booth Hire Melbourne | The Shan Booth",
   description:
-    "Photo booth hire for 18th birthdays in Melbourne. Unlimited prints, props, a custom strip with the name and an attendant all night. 3 hours from $550.",
+    "Photo booth hire for 18th birthdays in Melbourne. Unlimited prints, props, a custom strip with the name and an attendant all night. 3 hours from $560.",
   h1: "18th Birthday Photo Booth Hire in Melbourne",
   crumb: "18th birthdays",
   serviceType: "18th Birthday Photo Booth Hire",

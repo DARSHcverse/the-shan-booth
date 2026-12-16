@@ -10,7 +10,7 @@ const EnclosedBoothPage = () => (
       <title>Enclosed Photo Booth Hire Melbourne | The Shan Booth</title>
       <meta
         name="description"
-        content="Private enclosed photo booth hire in Melbourne with a Canon R100 mirrorless camera, unlimited prints & a friendly attendant. From $390 for 2 hours."
+        content="Private enclosed photo booth hire in Melbourne with a Canon R100 mirrorless camera, unlimited prints & a friendly attendant. From $400 for 2 hours."
         key="description"
       />
       <link rel="canonical" href="https://www.photoboothwithshan.com.au/enclosed-booth" />
@@ -40,7 +40,7 @@ const EnclosedBoothPage = () => (
           description: "Private enclosed photo booth hire in Melbourne with a Canon R100 mirrorless camera, Surface Pro setup, unlimited instant prints and an attendant.",
           path: "/enclosed-booth",
           image: "/images/enclosed.jpeg",
-          lowPrice: 390,
+          lowPrice: 400,
           highPrice: 800,
         })}
       />

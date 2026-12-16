@@ -4,12 +4,12 @@ export const post = {
   title: "Birthday Photo Booth Ideas for Melbourne Parties — 18ths, 21sts, Kids & Milestones (2026)",
   seoTitle: "Birthday Photo Booth Hire Melbourne: 18th, 21st & Kids Ideas",
   date: "2026-11-06",
-  dateModified: "2026-11-06",
+  dateModified: "2026-12-16",
   author: "Photo Booth With Shan",
   slug: "birthday-photo-booth-ideas",
   image: "/images/joyful-young-man-wearing-party-hat-gestures-call-me-sign-standing-with-smiling-young-girl-wearing-party-hat-holding-birthday-cake-gesturing-call-me-sign-isolated-pink-wall.webp",
   excerpt:
-    "Which booth suits an 18th, a 21st, a kids' party or a 50th? Themes, props, how many hours, and prices from $390 for Melbourne birthday parties this summer.",
+    "Which booth suits an 18th, a 21st, a kids' party or a 50th? Themes, props, how many hours, and prices from $400 for Melbourne birthday parties this summer.",
   keywords: [
     "birthday photo booth hire Melbourne",
     "18th birthday photo booth",
@@ -56,7 +56,7 @@ export const post = {
   </ul>
 
   <h2>💰 Birthday Photo Booth Prices</h2>
-  <p>Birthday parties use our standard pricing: <strong>$390 for 2 hours</strong> or <strong>$550 for 3 hours</strong> (open or enclosed booth), and the Glam Booth from <strong>$490</strong>. Delivery within 40&nbsp;km, setup, an attendant, props and unlimited prints are included. See the <a href="/blog/photobooth-cost-australia">full price guide</a>.</p>
+  <p>Birthday parties use our standard pricing: <strong>$400 for 2 hours</strong> or <strong>$560 for 3 hours</strong> (open or enclosed booth), and the Glam Booth from <strong>$490</strong>. Delivery within 40&nbsp;km, setup, an attendant, props and unlimited prints are included. See the <a href="/blog/photobooth-cost-australia">full price guide</a>.</p>
 
   <h2>❓ Birthday Photo Booth FAQs</h2>
   <h3>Can you set up at home or in a backyard?</h3>

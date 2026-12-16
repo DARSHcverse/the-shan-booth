@@ -6,7 +6,7 @@ const PAGE = {
   title: "School Formal Photo Booth Hire Melbourne | The Shan Booth",
   // Brief's meta mentioned "WWCC-checked attendants"; left out until Darshan confirms.
   description:
-    "Year 10 and Year 12 formal photo booths in Melbourne. School-branded strips, unlimited prints, an attendant all night and an online gallery. From $390.",
+    "Year 10 and Year 12 formal photo booths in Melbourne. School-branded strips, unlimited prints, an attendant all night and an online gallery. From $400.",
   h1: "School Formal Photo Booth Hire in Melbourne",
   crumb: "School formals",
   serviceType: "School Formal Photo Booth Hire",

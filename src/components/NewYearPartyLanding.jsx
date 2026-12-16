@@ -14,7 +14,7 @@ const NewYearPartyLanding = () => {
         <title>New Year’s Eve Photo Booth Hire Melbourne | The Shan Booth</title>
         <meta
           name="description"
-          content="Photo booth hire for New Year’s Eve & New Year parties in Melbourne, Tarneit & Geelong. Unlimited prints, fun props & instant sharing. From $390."
+          content="Photo booth hire for New Year’s Eve & New Year parties in Melbourne, Tarneit & Geelong. Unlimited prints, fun props & instant sharing. From $400."
           key="description"
         />
         <meta

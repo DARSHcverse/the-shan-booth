@@ -10,8 +10,8 @@ const SITE_URL = "https://www.photoboothwithshan.com.au";
 // Open & Enclosed booth prices and inclusions, as listed on /packages.
 // The glam booth is priced separately ($490 to $860), so pages say which booth these prices are for.
 export const PACKAGES = {
-  2: { price: 390, text: "Unlimited photos and prints, props, a custom strip design and an attendant." },
-  3: { price: 550, text: "Everything in 2 hours, plus extra prints and an online gallery." },
+  2: { price: 400, text: "Unlimited photos and prints, props, a custom strip design and an attendant." },
+  3: { price: 560, text: "Everything in 2 hours, plus extra prints and an online gallery." },
   4: { price: 700, text: "Adds a printed guest book and a free USB of every photo." },
   5: { price: 800, text: "The 4-hour inclusions with an extra hour on the night." },
 };

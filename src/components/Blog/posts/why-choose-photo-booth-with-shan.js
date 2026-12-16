@@ -4,7 +4,7 @@ export const post = {
   title: "Why Choose Photo Booth With Shan — Melbourne’s Best Photo Booth Hire (2026)",
   seoTitle: "Why Choose Photo Booth With Shan | Melbourne (2026)",
   date: "2025-10-19",
-  dateModified: "2026-08-18",
+  dateModified: "2026-12-16",
   author: "Photo Booth With Shan",
   slug: "why-choose-photo-booth-with-shan",
   excerpt:
@@ -23,7 +23,7 @@ export const post = {
   <h2>🎉 1. Affordable Photo Booth Packages</h2>
   <p>We offer flexible <a href="/packages">photo booth hire packages</a> to suit every event and budget — from weddings and birthdays to corporate functions. Every package includes <strong>unlimited photos</strong>, <strong>instant prints</strong>, and a <strong>professional booth attendant</strong>.</p>
   <ul>
-    <li>Standard Booths — starting from $390 for 2 hours</li>
+    <li>Standard Booths — starting from $400 for 2 hours</li>
     <li>Glam Booths — starting from $490 for 2 hours</li>
     <li>Custom add-ons and upgrades available</li>
   </ul>

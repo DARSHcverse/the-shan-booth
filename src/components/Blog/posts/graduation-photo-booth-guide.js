@@ -4,7 +4,7 @@ export const post = {
   title: "Graduation Photo Booth Guide 2026 — Kinder, Grade 6, Year 12 & Uni Dates in Melbourne",
   seoTitle: "Graduation Photo Booth Melbourne 2026: Kinder to Uni Dates",
   date: "2026-11-06",
-  dateModified: "2026-11-06",
+  dateModified: "2026-12-16",
   author: "Photo Booth With Shan",
   slug: "graduation-photo-booth-guide",
   image: "/images/gradbooth.webp",
@@ -84,7 +84,7 @@ export const post = {
   <p>If you're a school booking multiple events (for example Grade 6 graduation plus a staff end-of-year function), we can carry the same branding across both. See our <a href="/christmas">Christmas &amp; end-of-year packages</a>.</p>
 
   <h2>💰 Graduation Photo Booth Prices</h2>
-  <p>Graduation bookings use our standard pricing: <strong>from $390 for 2 hours</strong> (open or enclosed booth) or <strong>$490</strong> for the Glam Booth. Delivery within 40&nbsp;km, setup, an attendant, props and unlimited prints are all included. See the <a href="/blog/photobooth-cost-australia">full price breakdown</a> or <a href="${QUICK_QUOTE_URL}">get your price in 20 seconds</a>.</p>
+  <p>Graduation bookings use our standard pricing: <strong>from $400 for 2 hours</strong> (open or enclosed booth) or <strong>$490</strong> for the Glam Booth. Delivery within 40&nbsp;km, setup, an attendant, props and unlimited prints are all included. See the <a href="/blog/photobooth-cost-australia">full price breakdown</a> or <a href="${QUICK_QUOTE_URL}">get your price in 20 seconds</a>.</p>
 
   <h2>❓ Graduation Photo Booth FAQs</h2>
   <h3>Can you set up in a school hall or gym?</h3>

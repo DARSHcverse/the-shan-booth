@@ -42,6 +42,12 @@ module.exports = {
       "/christmas",
       "/birthday",
       "/quickquote",
+      // Jan to Jun 2027 event pages (SEO build brief, Dec 2026)
+      "/lunar-new-year-photo-booth-hire-melbourne",
+      "/valentines-day-photo-booth-hire-melbourne",
+      "/engagement-party-photo-booth-hire-melbourne",
+      "/18th-birthday-photo-booth-hire-melbourne",
+      "/21st-birthday-photo-booth-hire-melbourne",
     ]);
 
     if (keyPages.has(path)) {

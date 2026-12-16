@@ -1161,3 +1161,14 @@ main.rd-landing,
 .rd-landing .blog-content th { background: var(--rd-soft); color: var(--rd-text); font-family: var(--rd-f-head); font-weight: 600; }
 .rd-landing .blog-content tr:last-child td { border-bottom: 0; }
 .rd-landing .blog-content td strong { color: var(--rd-text); }
+
+/* ---- event landing template (EventLanding.jsx) ---- */
+.rd-landing .event-crumbs {
+  text-align: center;
+  font-size: .9rem;
+  color: var(--rd-muted);
+  margin: 0 auto 14px;
+}
+.rd-landing .event-crumbs a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.rd-landing .event-crumbs span[aria-hidden] { margin: 0 4px; }
+.rd-landing > p + .event-cta-top { margin: -16px auto 40px; }

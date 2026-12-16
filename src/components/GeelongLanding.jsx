@@ -1,5 +1,6 @@
 import Head from "next/head";
 import { QUICK_QUOTE_URL } from "../lib/siteLinks";
+import Link from "next/link";
 
 const boothImg1 = "/images/hero-banner.webp";
 const boothImg2 = "/images/hero-banner-2.webp";
@@ -172,7 +173,7 @@ const GeelongLanding = () => {
               <h3>All-Night Package</h3>
               <p>
                 Non-stop fun for big receptions and gala nights.{" "}
-                <a href="/packages">View packages.</a>
+                <Link href="/packages">View packages.</Link>
               </p>
             </div>
           </div>
@@ -210,7 +211,7 @@ const GeelongLanding = () => {
             <li>Consider a guestbook station to keep prints and handwritten notes.</li>
           </ul>
           <p>
-            Want to compare options? You can explore our full range of <a href="/packages">packages</a>
+            Want to compare options? You can explore our full range of <Link href="/packages">packages</Link>
             or ask for tailored advice on the <a href={QUICK_QUOTE_URL}>Quick Quote</a> page. We’re
             happy to help you choose the right booth, timeline, and layout for your Geelong event.
           </p>
@@ -257,15 +258,15 @@ const GeelongLanding = () => {
           ></iframe>
         </div>
 
-        <p className="hint-text">📚 Helpful guides: <a href="/blog/photobooth-cost-australia">photo booth hire cost 2026</a> · <a href="/blog/graduation-photo-booth-guide">graduation dates &amp; ideas</a> · <a href="/blog/birthday-photo-booth-ideas">birthday party ideas</a></p>
+        <p className="hint-text">📚 Helpful guides: <Link href="/blog/photobooth-cost-australia">photo booth hire cost 2026</Link> · <Link href="/blog/graduation-photo-booth-guide">graduation dates &amp; ideas</Link> · <Link href="/blog/birthday-photo-booth-ideas">birthday party ideas</Link></p>
 
         <div className="cta-center">
           <a href={QUICK_QUOTE_URL} className="cta-btn">
             📩 Get a Geelong Quote
           </a>
-          <a href="/booking" className="cta-btn">
+          <Link href="/booking" className="cta-btn">
             📅 Book Your Date
-          </a>
+          </Link>
         </div>
 
         <div className="seo-keywords" aria-hidden="false">

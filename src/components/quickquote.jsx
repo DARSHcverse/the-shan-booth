@@ -4,6 +4,7 @@ import { useRouter } from "next/router";
 import { useRedesignReveal } from "../lib/useRedesign";
 import { serviceSchema, JsonLd } from "../lib/serviceSchema";
 import { track } from "../lib/track";
+import Link from "next/link";
 
 // Keep in sync with Bookingpage.jsx / PackagesPage.jsx
 const BOOTHS = [
@@ -151,7 +152,7 @@ const QuickQuote = () => {
           </button>
           {status && <p className="booking-status" role="alert">{status}</p>}
           <p className="rd-book-help">
-            Ready to lock it in? <a href="/booking">Book now</a> · or call <a href="tel:+61414521425">+61 414 521 425</a>
+            Ready to lock it in? <Link href="/booking">Book now</Link> · or call <a href="tel:+61414521425">+61 414 521 425</a>
           </p>
         </form>
       </div>

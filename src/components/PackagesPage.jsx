@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import Head from "next/head";
 import { QUICK_QUOTE_URL } from "../lib/siteLinks";
 import { useRedesignReveal } from "../lib/useRedesign";
+import Link from "next/link";
 
 const PackagesPage = () => {
   const [activeType, setActiveType] = useState('standard');
@@ -260,7 +261,7 @@ const PackagesPage = () => {
           <div className="rd-head rd-reveal">
             <span className="rd-eyebrow">Always included</span>
             <h2>Every package, no upsells</h2>
-            <p>The price you see covers the whole experience — from delivery to pack-down. See how it compares in our <a href="/blog/photobooth-cost-australia">2026 photo booth price guide</a>.</p>
+            <p>The price you see covers the whole experience — from delivery to pack-down. See how it compares in our <Link href="/blog/photobooth-cost-australia">2026 photo booth price guide</Link>.</p>
           </div>
           <div className="rd-incl rd-reveal">
             <div><span className="rd-ic" aria-hidden="true">🚚</span><div><b>Delivery &amp; setup</b><small>Free within 40km</small></div></div>
@@ -278,10 +279,10 @@ const PackagesPage = () => {
         <div className="rd-wrap rd-prose">
           <h2>Why Choose Our Photo Booth Hire Melbourne Packages</h2>
           <p>
-            Our <a href="/">photo booth hire Melbourne</a> packages are designed to provide exceptional value while maintaining the highest standards of quality and service. We've structured our pricing to be competitive and transparent, ensuring you know exactly what's included in each package. Whether you select a standard 2-hour package or opt for our premium all-night option, you'll receive the same level of professional service and attention to detail.
+            Our <Link href="/">photo booth hire Melbourne</Link> packages are designed to provide exceptional value while maintaining the highest standards of quality and service. We've structured our pricing to be competitive and transparent, ensuring you know exactly what's included in each package. Whether you select a standard 2-hour package or opt for our premium all-night option, you'll receive the same level of professional service and attention to detail.
           </p>
           <p>
-            Each <a href="/">photo booth hire Melbourne</a> package from The Shan Booth comes complete with expert setup and teardown, skilled booth operators, unlimited photo opportunities, instant printouts, and full digital image access. Our all-inclusive approach means everything you need is included upfront, eliminating concerns about extra charges or overlooked services.
+            Each <Link href="/">photo booth hire Melbourne</Link> package from The Shan Booth comes complete with expert setup and teardown, skilled booth operators, unlimited photo opportunities, instant printouts, and full digital image access. Our all-inclusive approach means everything you need is included upfront, eliminating concerns about extra charges or overlooked services.
           </p>
           <h3>What’s Included in Every Package</h3>
           <ul>

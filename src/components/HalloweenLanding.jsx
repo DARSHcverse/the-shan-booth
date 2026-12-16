@@ -1,6 +1,7 @@
 import React from "react";
 import Head from "next/head";
 import { serviceSchema, JsonLd } from "../lib/serviceSchema";
+import Link from "next/link";
 const halloweenBackdrop = '/images/halloween.webp';
 const halloweenStrip = '/images/halloweenstrip.webp';
 const ghostIcon = '/images/ghost.webp';
@@ -159,8 +160,8 @@ const HalloweenLanding = () => {
           <p>
             Planning a Halloween function and an end-of-year party? Book them together and we will
             carry your template styling across both events. See our{" "}
-            <a href="/christmas">Christmas packages</a> or read our{" "}
-            <a href="/blog/halloween-photo-booth-ideas">Halloween themes &amp; props guide</a>.
+            <Link href="/christmas">Christmas packages</Link> or read our{" "}
+            <Link href="/blog/halloween-photo-booth-ideas">Halloween themes &amp; props guide</Link>.
           </p>
         </div>
 
@@ -188,7 +189,7 @@ const HalloweenLanding = () => {
         </div>
 
         <div className="cta-center">
-          <a href="/booking" className="cta-btn">Book Your Spooky Photobooth Today</a>
+          <Link href="/booking" className="cta-btn">Book Your Spooky Photobooth Today</Link>
         </div>
 
         <div className="seo-keywords" aria-hidden="false">

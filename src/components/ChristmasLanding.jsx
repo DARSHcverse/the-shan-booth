@@ -1,6 +1,7 @@
 import React from "react";
 import Head from "next/head";
 import { QUICK_QUOTE_URL } from "../lib/siteLinks";
+import Link from "next/link";
 const christmasImg = '/images/christmas.webp';
 const christmasImg2 = '/images/christmas2.webp';
 
@@ -165,13 +166,13 @@ const ChristmasLanding = () => {
             Worth knowing: <strong>school formals and graduation nights</strong> run through these exact
             same weekends, so corporate and school events compete for the same dates. It makes December
             our tightest month — see our{" "}
-            <a href="/graduation">graduation packages</a> if you are booking both.
+            <Link href="/graduation">graduation packages</Link> if you are booking both.
           </p>
           <p>
             Also planning New Year? <strong>NYE 2026 falls on a Thursday</strong> heading into a long
             weekend, which usually means strong turnout. See our{" "}
-            <a href="/new-year-party">New Year party packages</a> or read the full{" "}
-            <a href="/blog/end-of-year-party-planning">end-of-year planning guide</a>.
+            <Link href="/new-year-party">New Year party packages</Link> or read the full{" "}
+            <Link href="/blog/end-of-year-party-planning">end-of-year planning guide</Link>.
           </p>
         </div>
 
@@ -187,9 +188,9 @@ const ChristmasLanding = () => {
             <li>🎁 <strong>Mon 28 December</strong>, the Boxing Day public holiday, for relaxed family get-togethers</li>
           </ul>
           <p>
-            Planning ideas: <a href="/blog/top-10-props">top 10 Christmas photo booth props</a>,{" "}
-            <a href="/blog/christmas-hire">why a booth works for Christmas parties</a>, and our{" "}
-            <a href="/blog/photobooth-cost-australia">2026 photo booth price guide</a>. Prices start at
+            Planning ideas: <Link href="/blog/top-10-props">top 10 Christmas photo booth props</Link>,{" "}
+            <Link href="/blog/christmas-hire">why a booth works for Christmas parties</Link>, and our{" "}
+            <Link href="/blog/photobooth-cost-australia">2026 photo booth price guide</Link>. Prices start at
             <strong> $390 for 2 hours</strong>. Get your exact price with our <a href={QUICK_QUOTE_URL}>quick quote</a>.
           </p>
         </div>
@@ -218,7 +219,7 @@ const ChristmasLanding = () => {
         </div>
 
         <div className="cta-center">
-          <a href="/booking" className="cta-btn">Book Your Christmas Photobooth Today</a>
+          <Link href="/booking" className="cta-btn">Book Your Christmas Photobooth Today</Link>
         </div>
 
         <div className="seo-keywords" aria-hidden="false">

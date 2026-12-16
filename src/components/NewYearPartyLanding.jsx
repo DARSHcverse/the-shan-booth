@@ -1,6 +1,7 @@
 import React from "react";
 import Head from "next/head";
 import { serviceSchema, JsonLd } from "../lib/serviceSchema";
+import Link from "next/link";
 
 const newyearImg1 = '/images/newyear1.webp';
 const newyearImg2 = '/images/newyear2.webp';
@@ -107,12 +108,12 @@ const NewYearPartyLanding = () => {
         </div>
 
         <div className="cta-center">
-          <a href="/booking" className="cta-btn">
+          <Link href="/booking" className="cta-btn">
             Book Your New Year Photobooth
-          </a><br /><br />
-          <a href="/" className="cta-btn">
+          </Link><br /><br />
+          <Link href="/" className="cta-btn">
             Homepage
-          </a>
+          </Link>
         </div>
       </div>
     </>

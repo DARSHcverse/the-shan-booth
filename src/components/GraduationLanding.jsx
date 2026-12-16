@@ -2,6 +2,7 @@ import React from "react";
 import Head from "next/head";
 import { serviceSchema, JsonLd } from "../lib/serviceSchema";
 import { QUICK_QUOTE_URL } from "../lib/siteLinks";
+import Link from "next/link";
 const gradBackdrop = '/images/gradbooth.webp';
 const gradStrip = '/images/GradStrip.webp';
 
@@ -120,7 +121,7 @@ const GraduationLanding = () => {
           <p>
             Schools that confirm in September almost always get their preferred date. Schools enquiring
             in late November are usually choosing from what is left. If you are also planning a staff
-            end-of-year function, see our <a href="/christmas">Christmas packages</a> — booking both
+            end-of-year function, see our <Link href="/christmas">Christmas packages</Link> — booking both
             together lets us carry your school branding across both events.
           </p>
         </div>
@@ -140,7 +141,7 @@ const GraduationLanding = () => {
           </ul>
           <p>
             Dates, booth ideas and tips for each level are in our{" "}
-            <a href="/blog/graduation-photo-booth-guide">2026 graduation photo booth guide</a>.
+            <Link href="/blog/graduation-photo-booth-guide">2026 graduation photo booth guide</Link>.
             Prices start at <strong>$390 for 2 hours</strong>, with delivery, setup, an attendant and unlimited prints included.
             See your exact price with our <a href={QUICK_QUOTE_URL}>quick quote</a>.
           </p>
@@ -173,7 +174,7 @@ const GraduationLanding = () => {
         </div>
 
         <div className="cta-center">
-          <a href="/booking" className="cta-btn">Book Your Graduation Photobooth Today</a>
+          <Link href="/booking" className="cta-btn">Book Your Graduation Photobooth Today</Link>
         </div>
 
         <div className="seo-keywords" aria-hidden="false">

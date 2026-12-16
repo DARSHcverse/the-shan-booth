@@ -1,4 +1,5 @@
 import EventLanding from "./EventLanding";
+import Link from "next/link";
 
 const PAGE = {
   path: "/valentines-day-photo-booth-hire-melbourne",
@@ -51,7 +52,7 @@ const PAGE = {
           </li>
           <li>
             <strong>Heart props and a romantic backdrop</strong>, such as our{" "}
-            <a href="/backdrop">flower wall</a>
+            <Link href="/backdrop">flower wall</Link>
           </li>
           <li>
             <strong>Unlimited prints</strong> for every couple and group

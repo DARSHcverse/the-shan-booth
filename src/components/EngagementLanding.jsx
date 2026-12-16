@@ -1,4 +1,5 @@
 import EventLanding from "./EventLanding";
+import Link from "next/link";
 
 const PAGE = {
   path: "/engagement-party-photo-booth-hire-melbourne",
@@ -54,8 +55,8 @@ const PAGE = {
       content: (
         <p>
           Many couples use the engagement party to try the booth before the big day. If you love it, we can bring the
-          same booth, strip style and backdrop to your <a href="/weddings">wedding</a>. Browse our{" "}
-          <a href="/backdrop">backdrops</a> to find the look you want.
+          same booth, strip style and backdrop to your <Link href="/weddings">wedding</Link>. Browse our{" "}
+          <Link href="/backdrop">backdrops</Link> to find the look you want.
         </p>
       ),
     },

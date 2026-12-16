@@ -122,19 +122,19 @@ const EventsPage = () => {
         </p>
 
         <p className="events-intro" style={{ marginTop: '1rem' }}>
-          Our <a href="/">photo booth hire Melbourne</a> service is versatile enough to enhance any type
+          Our <Link href="/">photo booth hire Melbourne</Link> service is versatile enough to enhance any type
           of celebration. From intimate gatherings to large-scale corporate functions, we adapt our
           approach to match the unique atmosphere and requirements of each event.
         </p>
 
         <p className="events-intro" style={{ marginTop: '1rem' }}>
-          When you choose our <a href="/">photo booth hire Melbourne</a> for your event, you're selecting
+          When you choose our <Link href="/">photo booth hire Melbourne</Link> for your event, you're selecting
           a service refined through years of experience across diverse celebrations.
         </p>
 
         <p className="events-intro" style={{ marginTop: '1rem' }}>
           Hosting your celebration in Geelong or the Bellarine? Visit our
-          <a href="/photoboothhiregeelong"> photo booth hire Geelong</a> page for local details.
+          <Link href="/photoboothhiregeelong"> photo booth hire Geelong</Link> page for local details.
         </p>
 
         {/* Every event and area page, so each one is linked from /events */}
@@ -185,13 +185,13 @@ const EventsPage = () => {
       <div className="container">
         <h2 className="section-title">Comprehensive Photo Booth Hire Melbourne for Every Event Type</h2>
         <p>
-          Our <a href="/">photo booth hire Melbourne</a> service extends beyond just providing equipment – we create experiences that enhance the atmosphere of your event and leave lasting impressions on your guests. Whether you're planning a formal corporate gala, a casual birthday celebration, or an elegant wedding reception, we have the expertise and resources to deliver a photo booth experience that perfectly matches your vision.
+          Our <Link href="/">photo booth hire Melbourne</Link> service extends beyond just providing equipment – we create experiences that enhance the atmosphere of your event and leave lasting impressions on your guests. Whether you're planning a formal corporate gala, a casual birthday celebration, or an elegant wedding reception, we have the expertise and resources to deliver a photo booth experience that perfectly matches your vision.
         </p>
         <p>
-          The versatility of our <a href="/">photo booth hire Melbourne</a> service stems from our dedication to adaptability and personalization. We collaborate extensively with event organizers, hosts, and planning teams to grasp the unique requirements and objectives of each occasion. Through this partnership model, we guarantee that all elements of the photo booth setup – including backdrop designs, prop collections, and template styles – integrate seamlessly with your event's aesthetic and elevate the overall attendee experience.
+          The versatility of our <Link href="/">photo booth hire Melbourne</Link> service stems from our dedication to adaptability and personalization. We collaborate extensively with event organizers, hosts, and planning teams to grasp the unique requirements and objectives of each occasion. Through this partnership model, we guarantee that all elements of the photo booth setup – including backdrop designs, prop collections, and template styles – integrate seamlessly with your event's aesthetic and elevate the overall attendee experience.
         </p>
         <p>
-          Partnering with The Shan Booth for your <a href="/">photo booth hire Melbourne</a> means working with a company that prioritizes your event's success. We combine extensive industry experience, state-of-the-art equipment, and genuine passion for creating memorable moments at every celebration. Get in touch with us to learn more about how we can transform your upcoming event into an extraordinary experience.
+          Partnering with The Shan Booth for your <Link href="/">photo booth hire Melbourne</Link> means working with a company that prioritizes your event's success. We combine extensive industry experience, state-of-the-art equipment, and genuine passion for creating memorable moments at every celebration. Get in touch with us to learn more about how we can transform your upcoming event into an extraordinary experience.
         </p>
       </div>
     </section>

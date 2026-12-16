@@ -2,6 +2,7 @@ import React from "react";
 import Head from "next/head";
 import { QUICK_QUOTE_URL } from "../lib/siteLinks";
 import { serviceSchema, breadcrumbSchema, JsonLd } from "../lib/serviceSchema";
+import Link from "next/link";
 const corporateImg1 = '/images/coperateimg.webp';
 const corporateImg2 = '/images/photobooth.webp';
 const corporateStrip = '/images/coporatestrip.webp';
@@ -217,8 +218,8 @@ const CorporateEventsLanding = () => {
             bilingual strips and props for the occasion brings everyone together, and the photos are great for your
             internal channels. Lunar New Year 2027 begins on Saturday 6 February, so team lunches and functions fall in
             the first two weeks of February. See our{" "}
-            <a href="/lunar-new-year-photo-booth-hire-melbourne">Lunar New Year photo booth hire</a> page, or our{" "}
-            <a href="/cultural-celebration-photo-booth-hire-melbourne">cultural celebration photo booths</a> for Diwali,
+            <Link href="/lunar-new-year-photo-booth-hire-melbourne">Lunar New Year photo booth hire</Link> page, or our{" "}
+            <Link href="/cultural-celebration-photo-booth-hire-melbourne">cultural celebration photo booths</Link> for Diwali,
             Eid and Holi.
           </p>
         </div>
@@ -229,7 +230,7 @@ const CorporateEventsLanding = () => {
             June is the second party season for many businesses. The 2026–27 financial year ends on Wednesday
             30 June 2027, so EOFY parties and client thank-you nights cluster in the second half of June. Friday
             nights go first, so book in April or May to get your preferred date. For more ideas, read our{" "}
-            <a href="/blog/corporate-event-trends">corporate photo booth trends</a>.
+            <Link href="/blog/corporate-event-trends">corporate photo booth trends</Link>.
           </p>
         </div>
 
@@ -244,7 +245,7 @@ const CorporateEventsLanding = () => {
 
         <div className="cta-center">
           <a href={QUICK_QUOTE_URL} className="cta-btn">Get a Business Quote</a>
-          <a href="/booking" className="cta-btn">Book a Corporate Booth</a>
+          <Link href="/booking" className="cta-btn">Book a Corporate Booth</Link>
         </div>
 
         <div className="seo-keywords" aria-hidden="true">

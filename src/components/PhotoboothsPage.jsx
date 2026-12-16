@@ -6,6 +6,7 @@ const enclosure = '/images/enclosed.jpeg';
 import { useRouter } from 'next/router';
 import { QUICK_QUOTE_URL } from '../lib/siteLinks';
 import { serviceSchema, JsonLd } from "../lib/serviceSchema";
+import Link from "next/link";
 
 const PhotoboothsPage = () => {
   const router = useRouter();
@@ -138,7 +139,7 @@ const PhotoboothsPage = () => {
               <li>Timeline: longer events benefit from packages with extra hours.</li>
             </ul>
             <p>
-              If you’re not sure which style fits best, explore our <a href="/packages">packages</a> or reach
+              If you’re not sure which style fits best, explore our <Link href="/packages">packages</Link> or reach
               out through the <a href={QUICK_QUOTE_URL}>Quick Quote</a> form for tailored advice.
             </p>
           </div>
@@ -174,7 +175,7 @@ const PhotoboothsPage = () => {
           </div>
 
           <div className="cta-center">
-            <a href="/packages" className="cta-btn">View Packages</a>
+            <Link href="/packages" className="cta-btn">View Packages</Link>
             <a href={QUICK_QUOTE_URL} className="cta-btn">Get a Quick Quote</a>
           </div>
         </div>

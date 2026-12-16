@@ -37,6 +37,7 @@
     "build": "next build",
     "postbuild": "next-sitemap",
     "start": "next start",
+    "lint": "eslint src next-sitemap.config.js",
     "db:dev": "node scripts/analytics-dev-db.mjs",
     "db:migrate": "node scripts/analytics-migrate.mjs",
     "test:analytics": "node --test src/lib/analytics/server.test.mjs"

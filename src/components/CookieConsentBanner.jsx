@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useConsent } from "./ConsentProvider";
+import Link from "next/link";
 
 function useFocusTrap(isOpen, containerRef, onRequestClose) {
   useEffect(() => {
@@ -78,9 +79,9 @@ export default function CookieConsentBanner() {
           <div className="cookie-banner__content">
             <p className="cookie-banner__text">
               We use cookies to improve your experience. You can accept, reject, or manage preferences.{" "}
-              <a className="cookie-banner__link" href="/privacy">
+              <Link className="cookie-banner__link" href="/privacy">
                 Privacy policy
-              </a>
+              </Link>
               .
             </p>
             <div className="cookie-banner__actions">

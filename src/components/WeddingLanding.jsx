@@ -1,4 +1,5 @@
 import EventLanding from "./EventLanding";
+import Link from "next/link";
 
 const PAGE = {
   path: "/weddings",
@@ -74,9 +75,9 @@ const PAGE = {
             beyond 40 km is quoted upfront.
           </p>
           <p className="hint-text">
-            Planning guides: <a href="/blog/wedding-photo-booth-ideas">wedding photo booth ideas</a> ·{" "}
-            <a href="/blog/open-vs-enclosed-photo-booth">open vs enclosed booths</a> ·{" "}
-            <a href="/blog/photobooth-cost-australia">photo booth price guide</a>
+            Planning guides: <Link href="/blog/wedding-photo-booth-ideas">wedding photo booth ideas</Link> ·{" "}
+            <Link href="/blog/open-vs-enclosed-photo-booth">open vs enclosed booths</Link> ·{" "}
+            <Link href="/blog/photobooth-cost-australia">photo booth price guide</Link>
           </p>
         </>
       ),

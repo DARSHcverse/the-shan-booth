@@ -1,6 +1,7 @@
 import React from "react";
 import Head from "next/head";
 import { serviceSchema, JsonLd } from "../lib/serviceSchema";
+import Link from "next/link";
 
 const schoolHoliday1 = '/images/schoolholiday1.webp';
 const schoolHoliday2 = '/images/schoolholiday2.webp';
@@ -122,9 +123,9 @@ const SchoolHolidayLanding = () => {
         </div>
 
         <div className="cta-center">
-          <a href="/booking" className="cta-btn">Book Your School Holiday Photobooth</a>
+          <Link href="/booking" className="cta-btn">Book Your School Holiday Photobooth</Link>
           <br /><br />
-          <a href="/" className="cta-btn">Homepage</a>
+          <Link href="/" className="cta-btn">Homepage</Link>
         </div>
 
         <div className="seo-keywords" aria-hidden="false">

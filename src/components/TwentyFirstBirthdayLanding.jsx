@@ -1,4 +1,5 @@
 import EventLanding from "./EventLanding";
+import Link from "next/link";
 
 const PAGE = {
   path: "/21st-birthday-photo-booth-hire-melbourne",
@@ -57,8 +58,8 @@ const PAGE = {
       content: (
         <p>
           Match the strip to your theme, whether that is black and gold, pastel or neon, and add a backdrop from our{" "}
-          <a href="/backdrop">backdrop range</a>. Choose the <a href="/open-booth">open booth</a> for big group shots,
-          or the <a href="/enclosed-booth">enclosed booth</a> for something more private that is great late at night.
+          <Link href="/backdrop">backdrop range</Link>. Choose the <Link href="/open-booth">open booth</Link> for big group shots,
+          or the <Link href="/enclosed-booth">enclosed booth</Link> for something more private that is great late at night.
         </p>
       ),
     },
@@ -67,7 +68,7 @@ const PAGE = {
       content: (
         <p>
           The same packages suit 30ths, 40ths, 50ths and 60ths. See our{" "}
-          <a href="/birthday">birthday photo booth hire</a> page for parties of every age.
+          <Link href="/birthday">birthday photo booth hire</Link> page for parties of every age.
         </p>
       ),
     },
